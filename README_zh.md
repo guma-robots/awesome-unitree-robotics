@@ -1,0 +1,127 @@
+# Awesome Unitree Robotics（宇树机器人开源工程与论文导航） [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+[![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
+[![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#硬件安全与-sdk-权限边界)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-80_Verified_Links-0D9488?style=flat-square)](#目录)
+
+> [🌎 English](README.md) | 🇨🇳 **简体中文**
+
+面向 **Unitree Robotics 宇树全系平台（G1、H1/H1-2、H2/H2-X、R1、Go2/Go2-W、As2/As2-W、B2/B2-W/B2-Ex）** 的中立开源工程与具身智能论文导航索引，完整收录官方 SDK、仿真器、全身控制（WBC）、遥操作与模仿学习、四足 SLAM 巡检、VLA / MCP 智能体、离线预检工具及 2025–2026 前沿论文。
+
+> **收录原则**：全部条目均经 HTTP 实测可访问，直连原始代码仓、官方文档或公开论文预印本；硬件操控安全与权限边界见文末 [硬件安全与 SDK 权限边界](#硬件安全与-sdk-权限边界)。
+
+---
+
+## 目录
+
+- [宇树官方 SDK、仿真器与固件工具](#宇树官方-sdk仿真器与固件工具)
+- [仿真、全身控制（WBC）与 RL 运动控制](#仿真全身控制wbc与-rl-运动控制)
+- [遥操作、动作重定向与模仿学习](#遥操作动作重定向与模仿学习)
+- [四足自主导航、SLAM 与工业巡检](#四足自主导航slam-与工业巡检)
+- [具身 VLA、基础模型与 MCP 智能体](#具身-vla基础模型与-mcp-智能体)
+- [离线预检与仿真工具（Preflight & Simulation Tools）](#离线预检与仿真工具preflight--simulation-tools)
+- [工程展示与开源架构参考（Commercial & Open Showcases）](#工程展示与开源架构参考commercial--open-showcases)
+- [精选学术论文（2025–2026）](#精选学术论文20252026)
+- [硬件安全与 SDK 权限边界](#硬件安全与-sdk-权限边界)
+
+---
+
+## 宇树官方 SDK、仿真器与固件工具
+
+由 [unitreerobotics](https://github.com/unitreerobotics) 官方维护的核心中间件、硬件驱动、CAD 资源与官方强化学习基线：
+
+1. [unitreerobotics/unitree_sdk2](https://github.com/unitreerobotics/unitree_sdk2) — 官方 C++ CycloneDDS SDK2，覆盖 G1/H1/H2/Go2/B2 高层体育接口与底层 `rt/lowcmd` 关节控制。
+2. [unitreerobotics/unitree_sdk2_python](https://github.com/unitreerobotics/unitree_sdk2_python) — 官方基于 `cyclonedds` 的 Python 接口，适合快速原型验证与状态订阅。
+3. [unitreerobotics/unitree_sdk2_rs](https://github.com/unitreerobotics/unitree_sdk2_rs) — 官方 Rust SDK 绑定，支持低延迟 DDS 状态收发。
+4. [unitreerobotics/unitree_ros2](https://github.com/unitreerobotics/unitree_ros2) — 官方 ROS 2 工作空间、CycloneDDS 网桥配置及 IDL 消息定义。
+5. [unitreerobotics/unitree_ros](https://github.com/unitreerobotics/unitree_ros) — 经典 ROS 1 URDF/Xacro 描述包与 Gazebo 仿真定义。
+6. [unitreerobotics/unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco) — 官方 MuJoCo 物理仿真器，直接桥接 `unitree_sdk2` DDS 话题做 Sim2Sim 零风险预演。
+7. [unitreerobotics/unitree_sim_isaaclab](https://github.com/unitreerobotics/unitree_sim_isaaclab) — 官方 NVIDIA Isaac Lab 多相机仿真与操作基准环境。
+8. [unitreerobotics/unitree_rl_gym](https://github.com/unitreerobotics/unitree_rl_gym) — 官方 Isaac Gym 强化学习训练与 Go2/H1/H1-2/G1 Sim2Real 部署流水线。
+9. [unitreerobotics/unitree_rl_lab](https://github.com/unitreerobotics/unitree_rl_lab) — 官方 Isaac Lab RL 框架，支持多卡训练与 `deploy.yaml` 导出。
+10. [unitreerobotics/unitree_rl_mjlab](https://github.com/unitreerobotics/unitree_rl_mjlab) — 官方基于 MuJoCo (`mjlab`) 的宇树人形与四足 RL 训练评测套件。
+11. [unitreerobotics/unitree_model](https://github.com/unitreerobotics/unitree_model) — 官方标准 URDF、MJCF 与 USD 机器人模型文件库。
+12. [unitreerobotics/unitree_cad](https://github.com/unitreerobotics/unitree_cad) — 官方机械结构 CAD（STEP/STL）与载荷支架图纸。
+13. [unitreerobotics/unitree_dds_wrapper](https://github.com/unitreerobotics/unitree_dds_wrapper) — 简化 CycloneDDS 订阅/发布样板代码的轻量 C++/Python 封装。
+14. [unitreerobotics/unitree_actuator_sdk](https://github.com/unitreerobotics/unitree_actuator_sdk) — 面向 GO-M8010-6 及 A1/B1 关节电机的 RS-485 底层串口驱动。
+15. [unitreerobotics/unilidar_sdk2](https://github.com/unitreerobotics/unilidar_sdk2) — 宇树 4D 激光雷达 L2 官方 SDK 与 ROS 驱动（L1 见 `unilidar_sdk`）。
+16. [unitreerobotics/point_lio_unilidar](https://github.com/unitreerobotics/point_lio_unilidar) — 针对宇树 L1/L2 半球激光雷达优化的 Point-LIO 惯性雷达里程计。
+17. [unitreerobotics/unitree_slam](https://github.com/unitreerobotics/unitree_slam) — 官方机载 SLAM 建图与航点导航 DDS 服务接口。
+18. [unitreerobotics/dfx_inspire_service](https://github.com/unitreerobotics/dfx_inspire_service) — 因时 RH56DFX 灵巧手串口转 DDS 服务（含 `dex1_1_service`、`brainco_hand_service`、`linker_hand_service`）。
+19. [unitreerobotics/z1_sdk](https://github.com/unitreerobotics/z1_sdk) — 宇树 Z1 六自由度机械臂官方开发套件（配套 `z1_controller` / `z1_ros`）。
+20. [unitreerobotics/unitree-app-templates](https://github.com/unitreerobotics/unitree-app-templates) — 宇树应用商店技能打包参考模板。
+21. [unitreerobotics/Publications](https://github.com/unitreerobotics/Publications) — 宇树科技官方公开发表论文与技术报告索引。
+
+---
+
+## 仿真、全身控制（WBC）与 RL 运动控制
+
+社区开源的物理仿真、全身动作跟踪与 Sim2Real 实机部署栈（完整 22–40 条目英文详注见 [English README](README.md#simulation-whole-body-control--rl-locomotion)）：
+
+- **仿真与基础设施**：[isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab) · [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) · [RLinf/RLinf](https://github.com/RLinf/RLinf) · [sailab-ai/NablaEngine](https://github.com/sailab-ai/NablaEngine)
+- **全身控制与 Sim2Real**：[LeCAR-Lab/ASAP](https://github.com/LeCAR-Lab/ASAP)（RSS 2025） · [HybridRobotics/whole_body_tracking](https://github.com/HybridRobotics/whole_body_tracking) · [TeleHuman/PBHC](https://github.com/TeleHuman/PBHC)（KungfuBot） · [linden713/humanoid_amp](https://github.com/linden713/humanoid_amp) · [mujocolab/g1_spinkick_example](https://github.com/mujocolab/g1_spinkick_example) · [fuyichen0725/blinkmimic](https://github.com/fuyichen0725/blinkmimic) · [Huy-Quang-Dao/instantTrack](https://github.com/Huy-Quang-Dao/instantTrack) · [nico-bohlinger/xmimic](https://github.com/nico-bohlinger/xmimic) · [VittorioPastore/m1mic-mlx](https://github.com/VittorioPastore/m1mic-mlx) · [yhx1203/parkour_mjlab](https://github.com/yhx1203/parkour_mjlab)
+- **C++/MPC 部署与四足步态**：[HansZ8/RoboJuDo](https://github.com/HansZ8/RoboJuDo) · [wty-yy/unitree_cpp_deploy](https://github.com/wty-yy/unitree_cpp_deploy) · [ansh1113/humanoid-motion-planning](https://github.com/ansh1113/humanoid-motion-planning) · [Improbable-AI/walk-these-ways](https://github.com/Improbable-AI/walk-these-ways) · [Teddy-Liao/walk-these-ways-go2](https://github.com/Teddy-Liao/walk-these-ways-go2) · [elijah-waichong-chan/go2-convex-mpc](https://github.com/elijah-waichong-chan/go2-convex-mpc)
+
+---
+
+## 遥操作、动作重定向与模仿学习
+
+XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3 / Vision Pro / PICO）：
+
+- **官方数采与标定栈**：[huggingface/lerobot](https://github.com/huggingface/lerobot) · [unitreerobotics/unitree_lerobot](https://github.com/unitreerobotics/unitree_lerobot) · [unitreerobotics/xr_teleoperate](https://github.com/unitreerobotics/xr_teleoperate) · [unitreerobotics/televuer](https://github.com/unitreerobotics/televuer) · [unitreerobotics/teleimager](https://github.com/unitreerobotics/teleimager) · [unitreerobotics/uni_calib](https://github.com/unitreerobotics/uni_calib) · [unitreerobotics/UniArmL1](https://github.com/unitreerobotics/UniArmL1) · [unitreerobotics/unifolm-decoupled-wbt](https://github.com/unitreerobotics/unifolm-decoupled-wbt)
+- **社区遥操作与动作库**：[OpenTeleVision/TeleVision](https://github.com/OpenTeleVision/TeleVision)（CoRL 2024） · [YanjieZe/TWIST](https://github.com/YanjieZe/TWIST)（CoRL 2025） · [jiachengliu3/OpenWBC](https://github.com/jiachengliu3/OpenWBC) · [mrzuang/GRIT_teleop_deploy](https://github.com/mrzuang/GRIT_teleop_deploy) · [SpringLight-Wang/g1_teleop](https://github.com/SpringLight-Wang/g1_teleop) · [NPCLEI/KungFuAthleteBot](https://github.com/NPCLEI/KungFuAthleteBot)
+
+---
+
+## 四足自主导航、SLAM 与工业巡检
+
+面向 Go2、As2、B2 与 B2-W 的 ROS 2 导航、WebRTC 通信与多机调度方案：
+
+- [abizovnuralem/go2_ros2_sdk](https://github.com/abizovnuralem/go2_ros2_sdk) — 支持 Go2 AIR/PRO/EDU 的社区 ROS 2 SLAM/Nav2 SDK。
+- [jizhang-cmu/autonomy_stack_go2](https://github.com/jizhang-cmu/autonomy_stack_go2) — CMU 开源的 Unitree Go2 完整自主探索导航栈。
+- [deepglint/FAST_LIO_LOCALIZATION_HUMANOID](https://github.com/deepglint/FAST_LIO_LOCALIZATION_HUMANOID) — 适配宇树 G1 人形机器人的雷达惯性定位包。
+- [Zhefan-Xu/isaac-go2-ros2](https://github.com/Zhefan-Xu/isaac-go2-ros2) & [HuangZihaooo/isaac-b2-ros2](https://github.com/HuangZihaooo/isaac-b2-ros2) — 基于 NVIDIA Isaac Sim + ROS 2 的 Go2 / B2 导航仿真平台。
+- [LauraMQuiros/b2w-rl](https://github.com/LauraMQuiros/b2w-rl) — 宇树 B2-W 轮足复杂地形统一强化学习控制策略。
+- [legion1581/unitree_webrtc_connect](https://github.com/legion1581/unitree_webrtc_connect) — 覆盖 Go2/As2/R1/G1/H2 的 Python WebRTC 驱动（配套 `legion1581/unitree_ui`）。
+- [hucebot/g1pilot](https://github.com/hucebot/g1pilot) · [Adyansh04/grove-g1](https://github.com/Adyansh04/grove-g1) · [legubiao/quadruped_ros2_control](https://github.com/legubiao/quadruped_ros2_control) · [real-lsy/That-nav](https://github.com/real-lsy/That-nav) · [RCILab/RCI_quadruped_robot_navigation](https://github.com/RCILab/RCI_quadruped_robot_navigation)
+
+---
+
+## 具身 VLA、基础模型与 MCP 智能体
+
+- [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) · [NVlabs/GR00T-WholeBodyControl](https://github.com/NVlabs/GR00T-WholeBodyControl) — NVIDIA 通用人形基础模型与全身控制框架。
+- [unitreerobotics/unifolm-vla](https://github.com/unitreerobotics/unifolm-vla) · [unitreerobotics/unitree_robotskills](https://github.com/unitreerobotics/unitree_robotskills) — 宇树官方 VLA 与 Agent 技能总线框架。
+- [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos) · [lpigeon/unitree-go2-mcp-server](https://github.com/lpigeon/unitree-go2-mcp-server) · [ros-claw/unitree-mujoco-mcp](https://github.com/ros-claw/unitree-mujoco-mcp) · [HenryLiu0405/Embodied-Harness](https://github.com/HenryLiu0405/Embodied-Harness)
+
+---
+
+## 离线预检与仿真工具（Preflight & Simulation Tools）
+
+由 GUMA Robots Engineering 维护的零依赖 Python 工程预检、CycloneDDS 诊断与仿真工具集（Apache-2.0）：
+
+1. [guma-robots/guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) — 统一 `guma` CLI、ROS 2 Humble + CycloneDDS Docker 配方、MuJoCo G1 安全限幅与 `unitree_sdk2_python` 状态监控。
+2. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` 网卡/MTU/UDP 诊断、CycloneDDS XML 生成及 Isaac Lab / MuJoCo / SDK2 Sim2Real 预检。
+3. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 面向 `B2` / `B2-Ex` / `As2-W` 的 20 Hz 工业巡检任务仿真器（含温度/气体电子围栏、安全返航与 Nav2 模板）。
+4. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — 浏览器端 9 层语义地图编辑器、ROS 2 `.pgm/.yaml` 与 `.pcd` 导入、Nav2 `KeepoutFilter` 导出及多层 A* 校验。
+
+---
+
+## 工程展示与开源架构参考（Commercial & Open Showcases）
+
+- [guma-robots/guma-robots-studio](https://github.com/guma-robots/guma-robots-studio) — L0–L6 分层语义记忆、32 项无遥控语音/交互技能架构规范与 `tools/validate_semantic_map.py` 开源校验 CLI（免登录 3D 沙盒演示：[lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/)）。
+- [guma-robots/guma-motion-studio](https://github.com/guma-robots/guma-motion-studio) — 面向 Unitree G1 机群的多场景 `perf_program/v1` 编排规范、50 Hz 全身实时防抖架构与 `tools/audit_seam_continuity.py` 开源接缝连续性审计 CLI（在线 3D 控台演示：[lllrobots.com/motion-demo/](https://www.lllrobots.com/motion-demo/)）。
+
+---
+
+## 精选学术论文（2025–2026）
+
+10 篇公开 arXiv 前沿研究见 [English README · Selected Research Papers](README.md#selected-research-papers-20252026)。
+
+---
+
+## 硬件安全与 SDK 权限边界
+
+- **先仿真后真机**：向实体电机下发 `rt/lowcmd` 前，务必先在 `unitree_mujoco` 或 `unitree_sim_isaaclab` 通过全部闭环测试。
+- **龙门架与物理急停**：人形机器人（G1 / H1 / H2 / R1）实机测试必须配合承重龙门架保护与手边有线物理急停开关。
+- **SDK2 版本边界**：采购或二开前核对官方授权档位——消费级 `Go2 AIR/PRO` 与 `As2 AIR/PRO` 不开放完整官方底层 `unitree_sdk2` 二开接口，科研开发需选用 `EDU`/开发授权版。
+- **防爆场景边界**：油气化工区部署 `B2-Ex` 前须核验官方防爆合格证与适用防爆区域等级。
