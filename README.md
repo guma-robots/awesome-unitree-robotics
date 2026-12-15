@@ -215,6 +215,26 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-16)
+
+**Repositories**
+
+- [zeonsunlightyu/LocomotionWithNP3O](https://github.com/zeonsunlightyu/LocomotionWithNP3O) — unitree Go2 robot learns locomotion with N-P3O algorithm and HIM alike policy trained by isaacgym
+- [botbotrobotics/BotBrain](https://github.com/botbotrobotics/BotBrain) — Modular open-source brain for legged robots. Web UI for teleops, autonomous navigation, mapping & monitoring. 3D-printable hardware that runs on ROS2.
+- [architjain19/unitree-go2-ros2](https://github.com/architjain19/unitree-go2-ros2) — Developing robot description model for Unitree Go2 robot configured with Champ Legged Robots Research Repository
+- [h-naderi/unitree-go2-slam-nav2](https://github.com/h-naderi/unitree-go2-slam-nav2) — Integration of SLAM and autonomous navigation on the Unitree-Go2 robot.
+- [tfoldi/go2-webrtc](https://github.com/tfoldi/go2-webrtc) — WebRTC API for Unitree GO2 Robots
+
+**arXiv Preprints**
+
+- **Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities** (2026-12) — [arXiv:2612.22832](https://arxiv.org/abs/2612.22832)
+- **WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them** (2026-12) — [arXiv:2612.21440](https://arxiv.org/abs/2612.21440)
+- **SeeBFM: Behavior Foundation Model That Sees** (2026-12) — [arXiv:2612.20633](https://arxiv.org/abs/2612.20633)
+- **RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation** (2026-12) — [arXiv:2612.18229](https://arxiv.org/abs/2612.18229)
+- **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction** (2026-12) — [arXiv:2612.17239](https://arxiv.org/abs/2612.17239)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
