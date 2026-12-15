@@ -2,13 +2,14 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-80_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-119_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
 
-A curated, vendor-neutral engineering index of official SDKs, simulation environments, whole-body control (WBC), teleoperation & imitation learning stacks, quadruped inspection/SLAM frameworks, VLA/MCP agents, preflight validators, and peer-reviewed / arXiv research for **Unitree Robotics** platforms (**G1, H1/H1-2, H2/H2-X, R1, Go2/Go2-W, As2/As2-W, B2/B2-W/B2-Ex**).
+A curated, vendor-neutral engineering index of official SDKs, simulation environments, whole-body control (WBC), teleoperation & imitation learning stacks, quadruped inspection/SLAM frameworks, VLA/MCP agents, episode DAQ & preflight validators, hardware inspection benchmarks, and peer-reviewed / arXiv research for **Unitree Robotics** platforms (**G1, H1/H1-2, H2/H2-X, R1, Go2/Go2-W, As2/As2-W, B2/B2-W/B2-Ex**).
 
-> **Maintenance Standard**: Every link in this index is HTTP-verified and points to primary repositories, official documentation, or published preprints. Safety-critical hardware notes are summarized under [Hardware Safety & SDK Access](#hardware-safety--sdk-access).
+> **Maintenance Standard**: Every link in this index is HTTP-verified (`200 OK`) and points to primary repositories, official documentation, benchmark datasets, or published preprints. Safety-critical hardware notes are summarized under [Hardware Safety & SDK Access](#hardware-safety--sdk-access).
 
 ---
 
@@ -19,7 +20,8 @@ A curated, vendor-neutral engineering index of official SDKs, simulation environ
 - [Teleoperation, Retargeting & Imitation Learning](#teleoperation-retargeting--imitation-learning)
 - [Quadruped Autonomy, SLAM & Industrial Inspection](#quadruped-autonomy-slam--industrial-inspection)
 - [Embodied VLA, Foundation Models & MCP Agents](#embodied-vla-foundation-models--mcp-agents)
-- [Preflight & Simulation Tools](#preflight--simulation-tools)
+- [Preflight, Episode QA & Simulation Tools](#preflight-episode-qa--simulation-tools)
+- [2026 Hardware & 48-Pt Used Inspection Resources](#2026-hardware--48-pt-used-inspection-resources)
 - [Commercial & Open Showcases](#commercial--open-showcases)
 - [Selected Research Papers (2025–2026)](#selected-research-papers-20252026)
 - [Hardware Safety & SDK Access](#hardware-safety--sdk-access)
@@ -59,24 +61,32 @@ Core middleware, hardware drivers, CAD assets, and official reinforcement-learni
 Open-source physics simulators, whole-body motion trackers, and Sim2Real policy deployment stacks built by the global robotics community.
 
 22. [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab) — Unified NVIDIA GPU-accelerated simulation and RL framework powering Unitree G1, H1/H2, and Go2/B2 training pipelines.
-23. [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) — Curated MuJoCo MJCF model library including verified Unitree G1, H1, and Go2 dynamic models.
-24. [RLinf/RLinf](https://github.com/RLinf/RLinf) — Scalable distributed reinforcement learning infrastructure for embodied agents and legged locomotion.
-25. [LeCAR-Lab/ASAP](https://github.com/LeCAR-Lab/ASAP) — *[RSS 2025]* Aligning simulation and real-world physics via delta-action models for agile Unitree G1 whole-body skills.
-26. [HybridRobotics/whole_body_tracking](https://github.com/HybridRobotics/whole_body_tracking) — Whole-body reference motion tracking stack bridging simulation policies to physical humanoid deployment.
-27. [TeleHuman/PBHC](https://github.com/TeleHuman/PBHC) — *KungfuBot*: physics-based humanoid whole-body control for highly dynamic Unitree G1 skills.
-28. [linden713/humanoid_amp](https://github.com/linden713/humanoid_amp) — Adversarial Motion Priors (AMP) implementation in NVIDIA Isaac Lab tailored for the Unitree G1.
-29. [mujocolab/g1_spinkick_example](https://github.com/mujocolab/g1_spinkick_example) — Minimal `mjlab` training tutorial demonstrating high-impulse spinning kicks on the Unitree G1.
-30. [fuyichen0725/blinkmimic](https://github.com/fuyichen0725/blinkmimic) — Rapid single-GPU whole-body motion tracking pipeline for the Unitree G1.
-31. [Huy-Quang-Dao/instantTrack](https://github.com/Huy-Quang-Dao/instantTrack) — Fast whole-body motion-tracking RL training framework benchmarked on Unitree G1.
-32. [nico-bohlinger/xmimic](https://github.com/nico-bohlinger/xmimic) — World-model-accelerated whole-body motion tracker supporting single-minute Unitree G1 training runs.
-33. [VittorioPastore/m1mic-mlx](https://github.com/VittorioPastore/m1mic-mlx) — Apple Silicon (MLX + CPU MuJoCo) training experiment for Unitree G1 whole-body motion tracking.
-34. [yhx1203/parkour_mjlab](https://github.com/yhx1203/parkour_mjlab) — `mjlab` RL codebase for perceptive parkour on Unitree G1 and Go2.
-35. [sailab-ai/NablaEngine](https://github.com/sailab-ai/NablaEngine) — Differentiable GPU physics engine in JAX providing exact simulation gradients for Unitree G1 control.
-36. [HansZ8/RoboJuDo](https://github.com/HansZ8/RoboJuDo) — Plug-and-play C++/Python policy deployment runtime supporting Unitree G1 and Go2.
-37. [wty-yy/unitree_cpp_deploy](https://github.com/wty-yy/unitree_cpp_deploy) — Clean C++ ONNX/TensorRT inference deployment template matching policies trained in `unitree_rl_lab`.
-38. [ansh1113/humanoid-motion-planning](https://github.com/ansh1113/humanoid-motion-planning) — ZMP preview control and A* footstep planning for Unitree G1 in MuJoCo.
-39. [Improbable-AI/walk-these-ways](https://github.com/Improbable-AI/walk-these-ways) — Classic multi-gait Sim2Real locomotion benchmark, paired with [Teddy-Liao/walk-these-ways-go2](https://github.com/Teddy-Liao/walk-these-ways-go2) for Unitree Go2.
-40. [elijah-waichong-chan/go2-convex-mpc](https://github.com/elijah-waichong-chan/go2-convex-mpc) — Model-based convex MPC locomotion controller implemented in MuJoCo for Unitree Go2.
+23. [mujocolab/mjlab](https://github.com/mujocolab/mjlab) — Isaac Lab API powered by MuJoCo-Warp for high-throughput RL and legged robotics research.
+24. [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) — Curated MuJoCo MJCF model library including verified Unitree G1, H1, and Go2 dynamic models.
+25. [robot-descriptions/awesome-robot-descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) — Curated URDF and MJCF robot descriptions across Unitree humanoid and quadruped platforms.
+26. [NVlabs/ProtoMotions](https://github.com/NVlabs/ProtoMotions) — NVIDIA Research GPU-accelerated simulation and learning framework for physically simulated humanoids.
+27. [RLinf/RLinf](https://github.com/RLinf/RLinf) — Scalable distributed reinforcement learning infrastructure for embodied agents and legged locomotion.
+28. [fan-ziqi/robot_lab](https://github.com/fan-ziqi/robot_lab) — Isaac Lab RL extension library supporting Unitree Go2, B2, G1, and H1 training workflows.
+29. [fan-ziqi/rl_sar](https://github.com/fan-ziqi/rl_sar) — Simulation verification and physical Sim2Real policy deployment for quadruped, wheeled, and humanoid robots.
+30. [abizovnuralem/go2_omniverse](https://github.com/abizovnuralem/go2_omniverse) — Unitree Go2 and Unitree G1 integration environments for NVIDIA Isaac Lab / Isaac Sim.
+31. [LeCAR-Lab/ASAP](https://github.com/LeCAR-Lab/ASAP) — *[RSS 2025]* Aligning simulation and real-world physics via delta-action models for agile Unitree G1 whole-body skills.
+32. [LeCAR-Lab/dial-mpc](https://github.com/LeCAR-Lab/dial-mpc) — Full-order sampling-based torque-level MPC via diffusion-style annealing for legged locomotion.
+33. [HybridRobotics/whole_body_tracking](https://github.com/HybridRobotics/whole_body_tracking) — Whole-body reference motion tracking stack bridging simulation policies to physical humanoid deployment.
+34. [TeleHuman/PBHC](https://github.com/TeleHuman/PBHC) — *KungfuBot*: physics-based humanoid whole-body control for highly dynamic Unitree G1 skills.
+35. [GTLIDAR/ImitationLab](https://github.com/GTLIDAR/ImitationLab) — Train whole-body motion trackers for the Unitree G1 in Isaac Lab with Newton/MJWarp.
+36. [linden713/humanoid_amp](https://github.com/linden713/humanoid_amp) — Adversarial Motion Priors (AMP) implementation in NVIDIA Isaac Lab tailored for the Unitree G1.
+37. [mujocolab/g1_spinkick_example](https://github.com/mujocolab/g1_spinkick_example) — Minimal `mjlab` training tutorial demonstrating high-impulse spinning kicks on the Unitree G1.
+38. [fuyichen0725/blinkmimic](https://github.com/fuyichen0725/blinkmimic) — Rapid single-GPU whole-body motion tracking pipeline for the Unitree G1.
+39. [Huy-Quang-Dao/instantTrack](https://github.com/Huy-Quang-Dao/instantTrack) — Fast whole-body motion-tracking RL training framework benchmarked on Unitree G1.
+40. [nico-bohlinger/xmimic](https://github.com/nico-bohlinger/xmimic) — World-model-accelerated whole-body motion tracker supporting single-minute Unitree G1 training runs.
+41. [VittorioPastore/m1mic-mlx](https://github.com/VittorioPastore/m1mic-mlx) — Apple Silicon (MLX + CPU MuJoCo) training experiment for Unitree G1 whole-body motion tracking.
+42. [yhx1203/parkour_mjlab](https://github.com/yhx1203/parkour_mjlab) — `mjlab` RL codebase for perceptive parkour on Unitree G1 and Go2.
+43. [sailab-ai/NablaEngine](https://github.com/sailab-ai/NablaEngine) — Differentiable GPU physics engine in JAX providing exact simulation gradients for Unitree G1 control.
+44. [HansZ8/RoboJuDo](https://github.com/HansZ8/RoboJuDo) — Plug-and-play C++/Python policy deployment runtime supporting Unitree G1 and Go2.
+45. [wty-yy/unitree_cpp_deploy](https://github.com/wty-yy/unitree_cpp_deploy) — Clean C++ ONNX/TensorRT inference deployment template matching policies trained in `unitree_rl_lab`.
+46. [ansh1113/humanoid-motion-planning](https://github.com/ansh1113/humanoid-motion-planning) — ZMP preview control and A* footstep planning for Unitree G1 in MuJoCo.
+47. [Improbable-AI/walk-these-ways](https://github.com/Improbable-AI/walk-these-ways) — Classic multi-gait Sim2Real locomotion benchmark, paired with [Teddy-Liao/walk-these-ways-go2](https://github.com/Teddy-Liao/walk-these-ways-go2) for Unitree Go2.
+48. [elijah-waichong-chan/go2-convex-mpc](https://github.com/elijah-waichong-chan/go2-convex-mpc) — Model-based convex MPC locomotion controller implemented in MuJoCo for Unitree Go2.
 
 ---
 
@@ -84,20 +94,22 @@ Open-source physics simulators, whole-body motion trackers, and Sim2Real policy 
 
 XR teleoperation rigs, multi-camera calibration servers, and dataset pipelines (`LeRobot`, Quest 3, Apple Vision Pro, VR).
 
-41. [huggingface/lerobot](https://github.com/huggingface/lerobot) — Hugging Face end-to-end robotics dataset and policy training library (ACT, Diffusion Policy, VLA).
-42. [unitreerobotics/unitree_lerobot](https://github.com/unitreerobotics/unitree_lerobot) — Official Unitree integration with LeRobot supporting G1 EDU, R1-7A, H1-2, and dexterous hands.
-43. [unitreerobotics/xr_teleoperate](https://github.com/unitreerobotics/xr_teleoperate) — Official WebXR teleoperation stack for Apple Vision Pro, Meta Quest 3, and PICO devices on Unitree humanoids.
-44. [unitreerobotics/televuer](https://github.com/unitreerobotics/televuer) — Official XR stereo vision and hand/controller tracking bridge used by `xr_teleoperate`.
-45. [unitreerobotics/teleimager](https://github.com/unitreerobotics/teleimager) — Official low-latency multi-camera capture server (UVC, RealSense, V4L2, GStreamer) for data collection.
-46. [unitreerobotics/uni_calib](https://github.com/unitreerobotics/uni_calib) — Official multi-camera intrinsic and hand-eye calibration utility for Unitree manipulation rigs.
-47. [unitreerobotics/UniArmL1](https://github.com/unitreerobotics/UniArmL1) — Lightweight robotic arm teleoperation and recording framework feeding directly into `unitree_lerobot`.
-48. [unitreerobotics/unifolm-decoupled-wbt](https://github.com/unitreerobotics/unifolm-decoupled-wbt) — Decoupled 29-DoF whole-body teleoperation pipeline for the Unitree G1.
-49. [OpenTeleVision/TeleVision](https://github.com/OpenTeleVision/TeleVision) — *[CoRL 2024]* Immersive stereo-visual teleoperation framework for bimanual humanoid data collection.
-50. [YanjieZe/TWIST](https://github.com/YanjieZe/TWIST) — *[CoRL 2025]* Teleoperated whole-body imitation system bridging human motion capture to agile G1/H1 execution.
-51. [jiachengliu3/OpenWBC](https://github.com/jiachengliu3/OpenWBC) — VR-based whole-body VLA teleoperation and synchronized data collection system for Unitree G1.
-52. [mrzuang/GRIT_teleop_deploy](https://github.com/mrzuang/GRIT_teleop_deploy) — Unitree G1 deployment stack for whole-body motion-tracking teleoperation.
-53. [SpringLight-Wang/g1_teleop](https://github.com/SpringLight-Wang/g1_teleop) — Lightweight Nintendo Joy-Con upper-body teleoperation demo for Unitree G1 arms and hands.
-54. [NPCLEI/KungFuAthleteBot](https://github.com/NPCLEI/KungFuAthleteBot) — Dynamic martial-arts retargeted motion dataset (848 clips) benchmarked for humanoid whole-body policies.
+49. [huggingface/lerobot](https://github.com/huggingface/lerobot) — Hugging Face end-to-end robotics dataset and policy training library (ACT, Diffusion Policy, VLA).
+50. [unitreerobotics/unitree_lerobot](https://github.com/unitreerobotics/unitree_lerobot) — Official Unitree integration with LeRobot supporting G1 EDU, R1-7A, H1-2, and dexterous hands.
+51. [unitreerobotics/xr_teleoperate](https://github.com/unitreerobotics/xr_teleoperate) — Official WebXR teleoperation stack for Apple Vision Pro, Meta Quest 3, and PICO devices on Unitree humanoids.
+52. [unitreerobotics/televuer](https://github.com/unitreerobotics/televuer) — Official XR stereo vision and hand/controller tracking bridge used by `xr_teleoperate`.
+53. [unitreerobotics/teleimager](https://github.com/unitreerobotics/teleimager) — Official low-latency multi-camera capture server (UVC, RealSense, V4L2, GStreamer) for data collection.
+54. [unitreerobotics/uni_calib](https://github.com/unitreerobotics/uni_calib) — Official multi-camera intrinsic and hand-eye calibration utility for Unitree manipulation rigs.
+55. [unitreerobotics/UniArmL1](https://github.com/unitreerobotics/UniArmL1) — Lightweight robotic arm teleoperation and recording framework feeding directly into `unitree_lerobot`.
+56. [unitreerobotics/unifolm-decoupled-wbt](https://github.com/unitreerobotics/unifolm-decoupled-wbt) — Decoupled 29-DoF whole-body teleoperation pipeline for the Unitree G1.
+57. [YanjieZe/GMR](https://github.com/YanjieZe/GMR) — *[ICRA 2026]* General Motion Retargeting (GMR): real-time CPU human-to-humanoid retargeting pipeline used with TWIST.
+58. [OpenTeleVision/TeleVision](https://github.com/OpenTeleVision/TeleVision) — *[CoRL 2024]* Immersive stereo-visual teleoperation framework for bimanual humanoid data collection.
+59. [YanjieZe/TWIST](https://github.com/YanjieZe/TWIST) — *[CoRL 2025]* Teleoperated whole-body imitation system bridging human motion capture to agile G1/H1 execution.
+60. [jiachengliu3/OpenWBC](https://github.com/jiachengliu3/OpenWBC) — VR-based whole-body VLA teleoperation and synchronized data collection system for Unitree G1.
+61. [mrzuang/GRIT_teleop_deploy](https://github.com/mrzuang/GRIT_teleop_deploy) — Unitree G1 deployment stack for whole-body motion-tracking teleoperation.
+62. [SpringLight-Wang/g1_teleop](https://github.com/SpringLight-Wang/g1_teleop) — Lightweight Nintendo Joy-Con upper-body teleoperation demo for Unitree G1 arms and hands.
+63. [NPCLEI/KungFuAthleteBot](https://github.com/NPCLEI/KungFuAthleteBot) — Dynamic martial-arts retargeted motion dataset (848 clips) benchmarked for humanoid whole-body policies.
+64. [datawhalechina/every-embodied](https://github.com/datawhalechina/every-embodied) — Step-by-step Python engineering tutorials covering VLA, OpenVLA, SmolVLA, and Pi0 from scratch.
 
 ---
 
@@ -105,18 +117,19 @@ XR teleoperation rigs, multi-camera calibration servers, and dataset pipelines (
 
 ROS 2 navigation stacks, WebRTC bridges, LiDAR localization, and multi-robot autonomy for Go2, As2, B2, and B2-W.
 
-55. [abizovnuralem/go2_ros2_sdk](https://github.com/abizovnuralem/go2_ros2_sdk) — Widely adopted unofficial ROS 2 SDK enabling SLAM and Nav2 on consumer Go2 AIR/PRO as well as EDU models.
-56. [jizhang-cmu/autonomy_stack_go2](https://github.com/jizhang-cmu/autonomy_stack_go2) — CMU Robotics full autonomy exploration and route-planning stack built for Unitree Go2.
-57. [deepglint/FAST_LIO_LOCALIZATION_HUMANOID](https://github.com/deepglint/FAST_LIO_LOCALIZATION_HUMANOID) — LiDAR-inertial localization package adapted for Unitree G1 humanoid deployments.
-58. [Zhefan-Xu/isaac-go2-ros2](https://github.com/Zhefan-Xu/isaac-go2-ros2) — NVIDIA Isaac Sim + ROS 2 autonomous navigation and exploration testbed for Unitree Go2.
-59. [HuangZihaooo/isaac-b2-ros2](https://github.com/HuangZihaooo/isaac-b2-ros2) — Isaac Sim + ROS 2 Humble simulation environment for the heavy-duty Unitree B2 quadruped.
-60. [LauraMQuiros/b2w-rl](https://github.com/LauraMQuiros/b2w-rl) — Unified wheeled-legged reinforcement learning policy for Unitree B2-W rough-terrain traversal.
-61. [legion1581/unitree_webrtc_connect](https://github.com/legion1581/unitree_webrtc_connect) — Python WebRTC driver supporting Go2, As2, R1, G1, and H2 telemetry and video streams (`legion1581/unitree_ui` provides a web dashboard).
-62. [hucebot/g1pilot](https://github.com/hucebot/g1pilot) — ROS 2 control, kinematics, and teleop integration package for the Unitree G1.
-63. [Adyansh04/grove-g1](https://github.com/Adyansh04/grove-g1) — ROS 2 Jazzy autonomy stack developed on `unitree_mujoco` for Unitree G1 navigation.
-64. [legubiao/quadruped_ros2_control](https://github.com/legubiao/quadruped_ros2_control) — `ros2_control` hardware-interface architecture supporting Sim2Real transfer on quadrupeds.
-65. [real-lsy/That-nav](https://github.com/real-lsy/That-nav) — 3D ROS 2 navigation stack built for wheeled-legged Unitree Go2-W with Livox MID-360 LiDAR.
-66. [RCILab/RCI_quadruped_robot_navigation](https://github.com/RCILab/RCI_quadruped_robot_navigation) — Multi-robot Open-RMF integration combining RL locomotion with Nav2 fleet scheduling.
+65. [abizovnuralem/go2_ros2_sdk](https://github.com/abizovnuralem/go2_ros2_sdk) — Widely adopted unofficial ROS 2 SDK enabling SLAM and Nav2 on consumer Go2 AIR/PRO as well as EDU models.
+66. [jizhang-cmu/autonomy_stack_go2](https://github.com/jizhang-cmu/autonomy_stack_go2) — CMU Robotics full autonomy exploration and route-planning stack built for Unitree Go2.
+67. [deepglint/FAST_LIO_LOCALIZATION_HUMANOID](https://github.com/deepglint/FAST_LIO_LOCALIZATION_HUMANOID) — LiDAR-inertial localization package adapted for Unitree G1 humanoid deployments.
+68. [liuyisen-bin/transformer-sru-lys](https://github.com/liuyisen-bin/transformer-sru-lys) — Transformer-SRU LiDAR navigation for Unitree G1 spanning Isaac Lab training, MuJoCo validation, and ROS 2 deployment.
+69. [Zhefan-Xu/isaac-go2-ros2](https://github.com/Zhefan-Xu/isaac-go2-ros2) — NVIDIA Isaac Sim + ROS 2 autonomous navigation and exploration testbed for Unitree Go2.
+70. [HuangZihaooo/isaac-b2-ros2](https://github.com/HuangZihaooo/isaac-b2-ros2) — Isaac Sim + ROS 2 Humble simulation environment for the heavy-duty Unitree B2 quadruped.
+71. [LauraMQuiros/b2w-rl](https://github.com/LauraMQuiros/b2w-rl) — Unified wheeled-legged reinforcement learning policy for Unitree B2-W rough-terrain traversal.
+72. [legion1581/unitree_webrtc_connect](https://github.com/legion1581/unitree_webrtc_connect) — Python WebRTC driver supporting Go2, As2, R1, G1, and H2 telemetry and video streams (`legion1581/unitree_ui` provides a web dashboard).
+73. [hucebot/g1pilot](https://github.com/hucebot/g1pilot) — ROS 2 control, kinematics, and teleop integration package for the Unitree G1.
+74. [Adyansh04/grove-g1](https://github.com/Adyansh04/grove-g1) — ROS 2 Jazzy autonomy stack developed on `unitree_mujoco` for Unitree G1 navigation.
+75. [legubiao/quadruped_ros2_control](https://github.com/legubiao/quadruped_ros2_control) — `ros2_control` hardware-interface architecture supporting Sim2Real transfer on quadrupeds.
+76. [real-lsy/That-nav](https://github.com/real-lsy/That-nav) — 3D ROS 2 navigation stack built for wheeled-legged Unitree Go2-W with Livox MID-360 LiDAR.
+77. [RCILab/RCI_quadruped_robot_navigation](https://github.com/RCILab/RCI_quadruped_robot_navigation) — Multi-robot Open-RMF integration combining RL locomotion with Nav2 fleet scheduling.
 
 ---
 
@@ -124,25 +137,40 @@ ROS 2 navigation stacks, WebRTC bridges, LiDAR localization, and multi-robot aut
 
 Vision-Language-Action models, robot skill buses, and Model Context Protocol (MCP) tool servers.
 
-67. [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) — NVIDIA foundation model for generalist humanoid manipulation and fine-tuning on Unitree G1 / H1 datasets.
-68. [NVlabs/GR00T-WholeBodyControl](https://github.com/NVlabs/GR00T-WholeBodyControl) — NVIDIA Research decoupled whole-body RL/teleop controller for humanoid loco-manipulation.
-69. [unitreerobotics/unifolm-vla](https://github.com/unitreerobotics/unifolm-vla) — Official Unitree Vision-Language-Action model alongside `unifolm-world-model-action` and `unifolm-wla`.
-70. [unitreerobotics/unitree_robotskills](https://github.com/unitreerobotics/unitree_robotskills) — Official robot skill framework connecting agent planners to Unitree G1-D, R1-D, and G1-EDU actions.
-71. [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos) — Agentic physical-space operating system supporting natural-language tasking on Unitree humanoids and quadrupeds.
-72. [lpigeon/unitree-go2-mcp-server](https://github.com/lpigeon/unitree-go2-mcp-server) — Model Context Protocol (MCP) server exposing Unitree Go2 locomotion and camera tools to LLM clients.
-73. [ros-claw/unitree-mujoco-mcp](https://github.com/ros-claw/unitree-mujoco-mcp) — MCP server wrapping `unitree_mujoco` simulation runs across G1, Go2, H1, B2, A2, and R1 models.
-74. [HenryLiu0405/Embodied-Harness](https://github.com/HenryLiu0405/Embodied-Harness) — VLM-driven planning and visual grounding harness built on Unitree G1.
+78. [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) — NVIDIA foundation model for generalist humanoid manipulation and fine-tuning on Unitree G1 / H1 datasets.
+79. [NVlabs/GR00T-WholeBodyControl](https://github.com/NVlabs/GR00T-WholeBodyControl) — NVIDIA Research decoupled whole-body RL/teleop controller for humanoid loco-manipulation.
+80. [physical-superintelligence-lab/Psi0](https://github.com/physical-superintelligence-lab/Psi0) — *[RSS 2026]* Psi-Zero Humanoid VLA foundation model for generalist manipulation and locomotion.
+81. [unitreerobotics/unifolm-vla](https://github.com/unitreerobotics/unifolm-vla) — Official Unitree Vision-Language-Action model alongside `unifolm-world-model-action` and `unifolm-wla`.
+82. [unitreerobotics/unitree_robotskills](https://github.com/unitreerobotics/unitree_robotskills) — Official robot skill framework connecting agent planners to Unitree G1-D, R1-D, and G1-EDU actions.
+83. [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos) — Agentic physical-space operating system supporting natural-language tasking on Unitree humanoids and quadrupeds.
+84. [robotmcp/ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) — Model Context Protocol (MCP) server connecting LLM agents to ROS and ROS 2 robotics stacks.
+85. [lpigeon/unitree-go2-mcp-server](https://github.com/lpigeon/unitree-go2-mcp-server) — Model Context Protocol (MCP) server exposing Unitree Go2 locomotion and camera tools to LLM clients.
+86. [ros-claw/unitree-mujoco-mcp](https://github.com/ros-claw/unitree-mujoco-mcp) — MCP server wrapping `unitree_mujoco` simulation runs across G1, Go2, H1, B2, A2, and R1 models.
+87. [HenryLiu0405/Embodied-Harness](https://github.com/HenryLiu0405/Embodied-Harness) — VLM-driven planning and visual grounding harness built on Unitree G1.
+88. [datawhalechina/dive-into-embodied-ai](https://github.com/datawhalechina/dive-into-embodied-ai) — End-to-end embodied AI engineering handbook linking RL, world models, VLA, and hardware deployment.
 
 ---
 
-## Preflight & Simulation Tools
+## Preflight, Episode QA & Simulation Tools
 
-Zero-dependency offline diagnostics, CycloneDDS network checks, semantic map validators, and mission simulators curated by GUMA Robots Engineering (`Apache-2.0`).
+Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ quality gates, semantic map validators, and mission simulators curated by GUMA Robots Engineering (`Apache-2.0` / `MIT`).
 
-75. [guma-robots/guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) — Unified Python CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard, and `unitree_sdk2_python` state monitor for Unitree G1, H2-X, R1, Go2, As2-W, and B2-Ex.
-76. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` host NIC/MTU/UDP diagnostics, CycloneDDS XML generator, and Isaac Lab / MuJoCo / SDK2 Sim2Real preflight checks.
-77. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 20 Hz quadruped patrol mission simulator (`B2` / `B2-Ex` / `As2-W`) with thermal/4-gas geofence rules, safe return-to-home, and Nav2 YAML/JSON templates.
-78. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — Browser-based 9-layer semantic map editor, `.pgm/.yaml` & `.pcd` importer, Nav2 `KeepoutFilter` / `FollowWaypoints` exporter, and multi-floor A* validator.
+89. [guma-robots/humanoid-daq-audit](https://github.com/guma-robots/humanoid-daq-audit) — Zero-dependency episode QA auditor for Unitree G1/H1-2/Go2, LeRobot & Isaac Lab datasets (detects frame drops, joint velocity spikes, multi-camera sync drift, and tactile force anomalies with HTML5 SVG reports; pairs with [DAQ Center](https://www.lllrobots.com/daq-demo/)).
+90. [guma-robots/guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) — Unified Python CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard, and `unitree_sdk2_python` state monitor for Unitree G1, H2-X, R1, Go2, As2-W, and B2-Ex.
+91. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` host NIC/MTU/UDP diagnostics, CycloneDDS XML generator, and Isaac Lab / MuJoCo / SDK2 Sim2Real preflight checks (paired with Hugging Face dataset [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)).
+92. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 20 Hz quadruped patrol mission simulator (`B2` / `B2-Ex` / `As2-W`) with thermal/4-gas geofence rules, safe return-to-home, and Nav2 YAML/JSON templates.
+93. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — Browser-based 9-layer semantic map editor, `.pgm/.yaml` & `.pcd` importer, Nav2 `KeepoutFilter` / `FollowWaypoints` exporter, and multi-floor A* validator.
+
+---
+
+## 2026 Hardware & 48-Pt Used Inspection Resources
+
+Procurement, pre-owned hardware verification checklists, open preflight datasets, and zero-login interactive workbenches for Unitree deployment teams:
+
+- **[GoomRobot](https://goomrobot.com/)** — Unitree G1/H2/Go2/B2 fleet sourcing, **48-point pre-owned Unitree hardware inspection protocol** (actuator backlash, battery cycle health, DDS/SDK2 tier checks), and deployment readiness guides.
+- **[Robsbao](https://robsbao.com/)** — Embodied robotics hardware marketplace, pre-owned unit certification records, and spare actuator/sensor sourcing.
+- **[Hugging Face: `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** — Public Sim2Real kinematic & CycloneDDS preflight benchmark dataset for Unitree platforms.
+- **Zero-Login Online Workbenches** — **[Robots Studio](https://www.lllrobots.com/studio-demo/)** (3D spatial exploration & L0–L6 memory) · **[Motion Studio](https://www.lllrobots.com/motion-demo/)** (8-scenario whole-body orchestration) · **[DAQ Center](https://www.lllrobots.com/daq-demo/)** (teleoperation & episode data quality console).
 
 ---
 
@@ -150,14 +178,29 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, semantic map val
 
 Reference architecture repositories and interactive browser sandboxes demonstrating full-stack deployment patterns.
 
-79. [guma-robots/guma-robots-studio](https://github.com/guma-robots/guma-robots-studio) — Open specification for `L0–L6` layered semantic memory, 32-skill zero-teleop HRI dispatch, and the standalone `tools/validate_semantic_map.py` CLI (interactive 3D sandbox available at [lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/)).
-80. [guma-robots/guma-motion-studio](https://github.com/guma-robots/guma-motion-studio) — Multi-scenario `perf_program/v1` choreography specification, 50 Hz whole-body stabilization reference, and standalone `tools/audit_seam_continuity.py` CLI for Unitree G1 fleets (live 3D console at [lllrobots.com/motion-demo/](https://www.lllrobots.com/motion-demo/)).
+94. [guma-robots/guma-robots-studio](https://github.com/guma-robots/guma-robots-studio) — Open specification for `L0–L6` layered semantic memory, 32-skill zero-teleop HRI dispatch, and the standalone `tools/validate_semantic_map.py` CLI (interactive 3D **Robots Studio** sandbox at [lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/)).
+95. [guma-robots/guma-motion-studio](https://github.com/guma-robots/guma-motion-studio) — Multi-scenario `perf_program/v1` choreography specification, 50 Hz whole-body stabilization reference, and standalone `tools/audit_seam_continuity.py` CLI for Unitree G1 fleets (live 3D **Motion Studio** console at [lllrobots.com/motion-demo/](https://www.lllrobots.com/motion-demo/)).
 
 ---
 
 ## Selected Research Papers (2025–2026)
 
-Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simulation benchmarks:
+Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simulation benchmarks (20 papers):
+
+### 2026 Latest Additions (December 2026)
+
+- **SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection** (2026-12) — [arXiv:2612.21978](https://arxiv.org/abs/2612.21978)
+- **STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds** (2026-12) — [arXiv:2612.21739](https://arxiv.org/abs/2612.21739)
+- **Learning Contact-Guided Blind Navigation for Humanoid Robots** (2026-12) — [arXiv:2612.20769](https://arxiv.org/abs/2612.20769)
+- **Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain** (2026-12) — [arXiv:2612.19473](https://arxiv.org/abs/2612.19473)
+- **PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints** (2026-12) — [arXiv:2612.18951](https://arxiv.org/abs/2612.18951)
+- **SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients** (2026-12) — [arXiv:2612.18505](https://arxiv.org/abs/2612.18505)
+- **Kin-pi: Physics-Normalized Policies for Zero-Shot Humanoid Control** (2026-12) — [arXiv:2612.18220](https://arxiv.org/abs/2612.18220)
+- **Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation** (2026-12) — [arXiv:2612.16207](https://arxiv.org/abs/2612.16207)
+- **Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search** (2026-12) — [arXiv:2612.12968](https://arxiv.org/abs/2612.12968)
+- **Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World** (2026-12) — [arXiv:2612.11498](https://arxiv.org/abs/2612.11498)
+
+### Core 2025–2026 Benchmarks
 
 - **Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Humanoid Whole-Body Tracking via Dual-Space Jacobian Transformers** (2026) — [arXiv:2612.05294](https://arxiv.org/abs/2612.05294v2)
 - **Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2** (2026) — [arXiv:2612.11790](https://arxiv.org/abs/2612.11790v1)
