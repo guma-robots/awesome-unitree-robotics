@@ -238,6 +238,23 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-17)
+
+**Repositories**
+
+- [andy-zhuo-02/go2_ros2_toolbox](https://github.com/andy-zhuo-02/go2_ros2_toolbox) — A toolbox for Unitree Go2 in SLAM and navigation (maybe more later)
+- [khaledgabr77/unitree_go2_ros2](https://github.com/khaledgabr77/unitree_go2_ros2) — The package provides a complete ROS 2 Jazzy integration for the Unitree Go2 quadrupedal robot using the CHAMP controller framework.
+
+**arXiv Preprints**
+
+- **SynREACH: A Synthetic Dataset and Benchmark for Embodiment-Conditioned Motion-Inducing Contactability** (2026-12) — [arXiv:2612.24500](https://arxiv.org/abs/2612.24500)
+- **NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning** (2026-12) — [arXiv:2612.24029](https://arxiv.org/abs/2612.24029)
+- **XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing** (2026-12) — [arXiv:2612.23821](https://arxiv.org/abs/2612.23821)
+- **What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy** (2026-12) — [arXiv:2612.17166](https://arxiv.org/abs/2612.17166)
+- **Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video** (2026-12) — [arXiv:2612.16265](https://arxiv.org/abs/2612.16265)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
