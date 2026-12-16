@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-119_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-120_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -155,11 +155,12 @@ Vision-Language-Action models, robot skill buses, and Model Context Protocol (MC
 
 Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ quality gates, semantic map validators, and mission simulators curated by GUMA Robots Engineering (`Apache-2.0` / `MIT`).
 
-89. [guma-robots/humanoid-daq-audit](https://github.com/guma-robots/humanoid-daq-audit) — Zero-dependency episode QA auditor for Unitree G1/H1-2/Go2, LeRobot & Isaac Lab datasets (detects frame drops, joint velocity spikes, multi-camera sync drift, and tactile force anomalies with HTML5 SVG reports; pairs with [DAQ Center](https://www.lllrobots.com/daq-demo/)).
-90. [guma-robots/guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) — Unified Python CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard, and `unitree_sdk2_python` state monitor for Unitree G1, H2-X, R1, Go2, As2-W, and B2-Ex.
-91. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` host NIC/MTU/UDP diagnostics, CycloneDDS XML generator, and Isaac Lab / MuJoCo / SDK2 Sim2Real preflight checks (paired with Hugging Face dataset [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)).
-92. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 20 Hz quadruped patrol mission simulator (`B2` / `B2-Ex` / `As2-W`) with thermal/4-gas geofence rules, safe return-to-home, and Nav2 YAML/JSON templates.
-93. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — Browser-based 9-layer semantic map editor, `.pgm/.yaml` & `.pcd` importer, Nav2 `KeepoutFilter` / `FollowWaypoints` exporter, and multi-floor A* validator.
+89. [guma-robots/unitree-used-inspection-cli](https://github.com/guma-robots/unitree-used-inspection-cli) — Zero-dependency 48-point (`NJ-01..NJ-48`) pre-owned Unitree & embodied robot hardware inspection validator & JSON/Markdown/HTML5 report CLI (pairs with [JiFuBao 48-Pt Guide](https://robotandpet.com/en/guides/48-point-video-inspection.html) & [`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)).
+90. [guma-robots/humanoid-daq-audit](https://github.com/guma-robots/humanoid-daq-audit) — Zero-dependency episode QA auditor for Unitree G1/H1-2/Go2, LeRobot & Isaac Lab datasets (detects frame drops, joint velocity spikes, multi-camera sync drift, and tactile force anomalies with HTML5 SVG reports; pairs with [DAQ Center](https://www.lllrobots.com/daq-demo/)).
+91. [guma-robots/guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) — Unified Python CLI, ROS 2 Humble + CycloneDDS Docker recipe, MuJoCo G1 guard, and `unitree_sdk2_python` state monitor for Unitree G1, H2-X, R1, Go2, As2-W, and B2-Ex.
+92. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` host NIC/MTU/UDP diagnostics, CycloneDDS XML generator, and Isaac Lab / MuJoCo / SDK2 Sim2Real preflight checks (paired with Hugging Face dataset [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)).
+93. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 20 Hz quadruped patrol mission simulator (`B2` / `B2-Ex` / `As2-W`) with thermal/4-gas geofence rules, safe return-to-home, and Nav2 YAML/JSON templates.
+94. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — Browser-based 9-layer semantic map editor, `.pgm/.yaml` & `.pcd` importer, Nav2 `KeepoutFilter` / `FollowWaypoints` exporter, and multi-floor A* validator.
 
 ---
 
@@ -168,7 +169,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 Procurement, pre-owned hardware verification checklists, open preflight datasets, and zero-login interactive workbenches for Unitree deployment teams:
 
 - **[GoomRobot](https://goomrobot.com/)** — Unitree G1/H2/Go2/B2 fleet sourcing, **48-point pre-owned Unitree hardware inspection protocol** (actuator backlash, battery cycle health, DDS/SDK2 tier checks), and deployment readiness guides.
-- **[JiFuBao (robotandpet.com)](https://robotandpet.com/)** ([English Guides](https://robotandpet.com/en/guides/)) — Independent embodied AI robot resale &amp; valuation platform (`212` models across `111+` brands), real-machine nameplate + handwritten date video verification, SDK transfer grading, and 48-point (`NJ-01~NJ-48`) official inspection.
+- **[JiFuBao (robotandpet.com)](https://robotandpet.com/)** ([English Guides](https://robotandpet.com/en/guides/) · [48-Pt Video Inspection](https://robotandpet.com/en/guides/48-point-video-inspection.html) · [Open CLI (`unitree-used-inspection-cli`)](https://github.com/guma-robots/unitree-used-inspection-cli)) — Independent embodied AI robot resale &amp; valuation platform (`212` models across `111+` brands), real-machine nameplate + handwritten date video verification, SDK transfer grading, and 48-point (`NJ-01~NJ-48`) official inspection.
 - **[Hugging Face: `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** · **[`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark)** · **[`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench)** · **[`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)** — Open Sim2Real preflight, 2026 TCO/ROI, 50 Hz stage choreography, and 212-model multi-brand used valuation + 48-point inspection benchmark datasets.
 - **[2026 Unitree Buyer &amp; Engineering Answer Hub (`lllrobots.com/en/guides/`)](https://www.lllrobots.com/en/guides/)** ([中文指南 `/guides/`](https://www.lllrobots.com/guides/)) — Structured technical &amp; procurement Q&amp;As across 8 tracks (TCO, stage rental, Ex patrol, DAQ, ROS 2/SDK2, 48-pt used inspection).
 - **Zero-Login Online Workbenches** — **[Robots Studio](https://www.lllrobots.com/studio-demo/)** (3D spatial exploration & L0–L6 memory) · **[Motion Studio](https://www.lllrobots.com/motion-demo/)** (8-scenario whole-body orchestration) · **[DAQ Center](https://www.lllrobots.com/daq-demo/)** (teleoperation & episode data quality console).
@@ -179,8 +180,8 @@ Procurement, pre-owned hardware verification checklists, open preflight datasets
 
 Reference architecture repositories and interactive browser sandboxes demonstrating full-stack deployment patterns.
 
-94. [guma-robots/guma-robots-studio](https://github.com/guma-robots/guma-robots-studio) — Open specification for `L0–L6` layered semantic memory, 32-skill zero-teleop HRI dispatch, and the standalone `tools/validate_semantic_map.py` CLI (interactive 3D **Robots Studio** sandbox at [lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/)).
-95. [guma-robots/guma-motion-studio](https://github.com/guma-robots/guma-motion-studio) — Multi-scenario `perf_program/v1` choreography specification, 50 Hz whole-body stabilization reference, and standalone `tools/audit_seam_continuity.py` CLI for Unitree G1 fleets (live 3D **Motion Studio** console at [lllrobots.com/motion-demo/](https://www.lllrobots.com/motion-demo/)).
+95. [guma-robots/guma-robots-studio](https://github.com/guma-robots/guma-robots-studio) — Open specification for `L0–L6` layered semantic memory, 32-skill zero-teleop HRI dispatch, and the standalone `tools/validate_semantic_map.py` CLI (interactive 3D **Robots Studio** sandbox at [lllrobots.com/studio-demo/](https://www.lllrobots.com/studio-demo/)).
+96. [guma-robots/guma-motion-studio](https://github.com/guma-robots/guma-motion-studio) — Multi-scenario `perf_program/v1` choreography specification, 50 Hz whole-body stabilization reference, and standalone `tools/audit_seam_continuity.py` CLI for Unitree G1 fleets (live 3D **Motion Studio** console at [lllrobots.com/motion-demo/](https://www.lllrobots.com/motion-demo/)).
 
 ---
 
