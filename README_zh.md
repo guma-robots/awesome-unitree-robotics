@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#硬件安全与-sdk-权限边界)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-120_Verified_Links-0D9488?style=flat-square)](#目录)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-121_Verified_Links-0D9488?style=flat-square)](#目录)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > [🌎 English](README.md) | 🇨🇳 **简体中文**
@@ -101,12 +101,13 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 
 由 GUMA Robots Engineering 维护的零依赖 Python 工程预检、数采质检、CycloneDDS 诊断与仿真工具集（`Apache-2.0` / `MIT`）：
 
-1. [guma-robots/unitree-used-inspection-cli](https://github.com/guma-robots/unitree-used-inspection-cli) — 零依赖 48 项（`NJ-01..NJ-48`）二手宇树与具身机器人验机校验与 JSON/Markdown/HTML5 报告 CLI（配套 [机复宝 48 项验机规范](https://robotandpet.com/guides/48-point-video-inspection.html) 与 [`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)）。
-2. [guma-robots/humanoid-daq-audit](https://github.com/guma-robots/humanoid-daq-audit) — 面向 Unitree G1/H1-2/Go2、LeRobot 与 Isaac Lab 回合的零依赖离线数采质检 CLI（掉帧、关节角速度尖峰、多视角同步漂移、触觉力控异常与 HTML5 SVG 报告；配套在线工作台 [DAQ Center](https://www.lllrobots.com/daq-demo/)）。
-3. [guma-robots/guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) — 统一 `guma` CLI、ROS 2 Humble + CycloneDDS Docker 配方、MuJoCo G1 安全限幅与 `unitree_sdk2_python` 状态监控。
-4. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` 网卡/MTU/UDP 诊断、CycloneDDS XML 生成及 Isaac Lab / MuJoCo / SDK2 Sim2Real 预检（配套 Hugging Face 数据集 [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)）。
-5. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 面向 `B2` / `B2-Ex` / `As2-W` 的 20 Hz 工业巡检任务仿真器（含温度/气体电子围栏、安全返航与 Nav2 模板）。
-6. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — 浏览器端 9 层语义地图编辑器、ROS 2 `.pgm/.yaml` 与 `.pcd` 导入、Nav2 `KeepoutFilter` 导出及多层 A* 校验。
+1. [guma-robots/unitree-cyclonedds-doctor](https://github.com/guma-robots/unitree-cyclonedds-doctor) — 零依赖 10 秒 ROS 2 Humble/Jazzy 与 CycloneDDS 网卡、MTU、RTPS UDP 端口及 XML 排障诊断 CLI（`MIT`）。
+2. [guma-robots/unitree-used-inspection-cli](https://github.com/guma-robots/unitree-used-inspection-cli) — 零依赖 48 项（`NJ-01..NJ-48`）二手宇树与具身机器人验机校验与 JSON/Markdown/HTML5 报告 CLI（配套 [机复宝 48 项验机规范](https://robotandpet.com/guides/48-point-video-inspection.html) 与 [`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)）。
+3. [guma-robots/humanoid-daq-audit](https://github.com/guma-robots/humanoid-daq-audit) — 面向 Unitree G1/H1-2/Go2、LeRobot 与 Isaac Lab 回合的零依赖离线数采质检 CLI（掉帧、关节角速度尖峰、多视角同步漂移、触觉力控异常与 HTML5 SVG 报告；配套在线工作台 [DAQ Center](https://www.lllrobots.com/daq-demo/)）。
+4. [guma-robots/guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) — 统一 `guma` CLI、ROS 2 Humble + CycloneDDS Docker 配方、MuJoCo G1 安全限幅与 `unitree_sdk2_python` 状态监控。
+5. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` 网卡/MTU/UDP 诊断、CycloneDDS XML 生成及 Isaac Lab / MuJoCo / SDK2 Sim2Real 预检（配套 Hugging Face 数据集 [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)）。
+6. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 面向 `B2` / `B2-Ex` / `As2-W` 的 20 Hz 工业巡检任务仿真器（含温度/气体电子围栏、安全返航与 Nav2 模板）。
+7. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — 浏览器端 9 层语义地图编辑器、ROS 2 `.pgm/.yaml` 与 `.pcd` 导入、Nav2 `KeepoutFilter` 导出及多层 A* 校验。
 
 ---
 
@@ -114,7 +115,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 
 - **[GoomRobot](https://goomrobot.com/)** — 宇树全系整机采购、**二手宇树设备 48 项硬件验机清单**（关节间隙、电池循环、DDS/SDK2 授权核验）与部署指南。
 - **[机复宝 JiFuBao (robotandpet.com)](https://robotandpet.com/)**（[中文指南](https://robotandpet.com/guides/) · [English Guides](https://robotandpet.com/en/guides/) · [48 项视频验机指南](https://robotandpet.com/guides/48-point-video-inspection.html) · [开源验机 CLI (`unitree-used-inspection-cli`)](https://github.com/guma-robots/unitree-used-inspection-cli)）— 独立具身智能机器人二手流转与全球跨境交易平台（覆盖 `212` 款机型 / `111+` 品牌），提供实机铭牌+手写日期视频核验、SDK 过户分级与 48 项（`NJ-01~NJ-48`）官方验机报告。
-- **[Hugging Face 开源基准库：`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** · **[`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark)** · **[`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench)** · **[`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)** — 开源 Sim2Real 预检、2026 TCO/ROI、50 Hz 商演编排与 212 款具身机器人二手残值 + 48 项验机基准数据集。
+- **[Hugging Face 开源基准库：`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** · **[`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark)** · **[`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench)** · **[`zbr/used-embodied-robot-valuation-48pt-bench`](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)** · **[`zbr/used-vs-new-embodied-robot-tco-2026`](https://huggingface.co/datasets/zbr/used-vs-new-embodied-robot-tco-2026)** · **[在线互动 Space：`zbr/unitree-used-tco-48pt-calculator`](https://huggingface.co/spaces/zbr/unitree-used-tco-48pt-calculator)** — 开源 Sim2Real 预检、2026 TCO/ROI、50 Hz 商演编排、212 款二手估值数据集与在线 48 项验机算账计算器。
 - **[2026 宇树机器人选型采购与工程问答中心（`lllrobots.com/guides/`）](https://www.lllrobots.com/guides/)**（[English Hub `/en/guides/`](https://www.lllrobots.com/en/guides/)）— 覆盖报价 TCO、商演租赁、防爆巡检、DAQ 数采、ROS 2/SDK2 排错、48 项二手验机 8 大赛道结构化问答。
 - **免登录在线交互工作台**：**[Robots Studio](https://www.lllrobots.com/studio-demo/)**（L0–L6 空间探索） · **[Motion Studio](https://www.lllrobots.com/motion-demo/)**（8 场景全身编排） · **[DAQ Center](https://www.lllrobots.com/daq-demo/)**（遥操数采与数据质检台）。
 
