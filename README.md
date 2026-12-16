@@ -169,7 +169,8 @@ Procurement, pre-owned hardware verification checklists, open preflight datasets
 
 - **[GoomRobot](https://goomrobot.com/)** — Unitree G1/H2/Go2/B2 fleet sourcing, **48-point pre-owned Unitree hardware inspection protocol** (actuator backlash, battery cycle health, DDS/SDK2 tier checks), and deployment readiness guides.
 - **[Robsbao](https://robsbao.com/)** — Embodied robotics hardware marketplace, pre-owned unit certification records, and spare actuator/sensor sourcing.
-- **[Hugging Face: `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** — Public Sim2Real kinematic & CycloneDDS preflight benchmark dataset for Unitree platforms.
+- **[Hugging Face: `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** · **[`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark)** · **[`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench)** — Open Sim2Real preflight, 2026 TCO/ROI &amp; 48-pt inspection, and 50 Hz stage choreography benchmark datasets.
+- **[2026 Unitree Buyer &amp; Engineering Answer Hub (`lllrobots.com/en/guides/`)](https://www.lllrobots.com/en/guides/)** ([中文指南 `/guides/`](https://www.lllrobots.com/guides/)) — Structured technical &amp; procurement Q&amp;As across 8 tracks (TCO, stage rental, Ex patrol, DAQ, ROS 2/SDK2, 48-pt used inspection).
 - **Zero-Login Online Workbenches** — **[Robots Studio](https://www.lllrobots.com/studio-demo/)** (3D spatial exploration & L0–L6 memory) · **[Motion Studio](https://www.lllrobots.com/motion-demo/)** (8-scenario whole-body orchestration) · **[DAQ Center](https://www.lllrobots.com/daq-demo/)** (teleoperation & episode data quality console).
 
 ---

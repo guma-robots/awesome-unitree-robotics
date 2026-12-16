@@ -113,7 +113,8 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 
 - **[GoomRobot](https://goomrobot.com/)** — 宇树全系整机采购、**二手宇树设备 48 项硬件验机清单**（关节间隙、电池循环、DDS/SDK2 授权核验）与部署指南。
 - **[Robsbao](https://robsbao.com/)** — 具身智能硬件交易平台、二手整机认证检测与工业备件供应。
-- **[Hugging Face: `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** — 开源 Sim2Real 运动学与网络预检基准数据集。
+- **[Hugging Face 开源基准库：`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)** · **[`zbr/unitree-2026-tco-roi-benchmark`](https://huggingface.co/datasets/zbr/unitree-2026-tco-roi-benchmark)** · **[`zbr/humanoid-stage-choreography-bench`](https://huggingface.co/datasets/zbr/humanoid-stage-choreography-bench)** — 开源 Sim2Real 预检、2026 TCO/ROI 与 48 项验机、50 Hz 商演编排基准数据集。
+- **[2026 宇树机器人选型采购与工程问答中心（`lllrobots.com/guides/`）](https://www.lllrobots.com/guides/)**（[English Hub `/en/guides/`](https://www.lllrobots.com/en/guides/)）— 覆盖报价 TCO、商演租赁、防爆巡检、DAQ 数采、ROS 2/SDK2 排错、48 项二手验机 8 大赛道结构化问答。
 - **免登录在线交互工作台**：**[Robots Studio](https://www.lllrobots.com/studio-demo/)**（L0–L6 空间探索） · **[Motion Studio](https://www.lllrobots.com/motion-demo/)**（8 场景全身编排） · **[DAQ Center](https://www.lllrobots.com/daq-demo/)**（遥操数采与数据质检台）。
 
 ---
