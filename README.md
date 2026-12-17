@@ -7,7 +7,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-135_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-136_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -181,6 +181,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 107. [guma-robots/unitree-sdk2-topic-hz-watchdog](https://github.com/guma-robots/unitree-sdk2-topic-hz-watchdog) — Zero-dependency Unitree `Go2 / G1 / B2 / R1` SDK2 & ROS 2 topic JSONL/CSV timestamp log analyzer checking `500 Hz` jitter, drop bursts & watchdog timeouts (`MIT`, `12/12` unit tests).
 108. [guma-robots/unitree-urdf-joint-limits-auditor](https://github.com/guma-robots/unitree-urdf-joint-limits-auditor) — Zero-dependency Unitree `Go2 / R1 / G1 / B2 / H2` static URDF linter verifying `<limit>` bounds, Sylvester `3x3` inertia positive-definiteness, collision primitives & kinematic tree (`MIT`, `12/12` unit tests).
 109. [guma-robots/unitree-im-teleop-latency-profiler](https://github.com/guma-robots/unitree-im-teleop-latency-profiler) — Zero-dependency Unitree `G1 / R1 / Go2` offline teleop JSONL/CSV profiler measuring E2E `p50/p95/p99` latency, frame drops, vision-action skew & `50 Hz` compliance (`MIT`, `12/12` unit tests).
+110. [guma-robots/unitree-patrol-waypoint-geofence-verifier](https://github.com/guma-robots/unitree-patrol-waypoint-geofence-verifier) — Zero-dependency Unitree `Go2 / B2 / B2-W` 2D/3D patrol mission verifier checking polygon geofence boundaries, exclusion crossings, slope/step caps & RTH battery margin (`MIT`, `12/12` unit tests).
 
 ---
 
