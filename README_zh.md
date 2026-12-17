@@ -114,6 +114,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 11. [guma-robots/unitree-robot-show-roi-calculator](https://github.com/guma-robots/unitree-robot-show-roi-calculator) — 零依赖宇树 `G1 / R1 / Go2` 商演租赁回本与新机/48 项验机二手 TCO 测算 CLI（`MIT`, `8/8` 单元测试）。
 12. [guma-robots/unitree-daq-lerobot-dataset-validator](https://github.com/guma-robots/unitree-daq-lerobot-dataset-validator) — 零依赖宇树 `G1 / R1 / Go2` LeRobot / HDF5 / MCAP 轨迹数采质检 CLI，校验 50 Hz 掉帧、关节限位、速度尖峰、时间戳单调性与多流同步漂移（`MIT`, `10/10` 单元测试）。
 13. [guma-robots/unitree-ros2-dds-network-preflight](https://github.com/guma-robots/unitree-ros2-dds-network-preflight) — 零依赖宇树 `Go2 EDU / G1 / R1 / B2` ROS 2 CycloneDDS / FastDDS 实机网络预检 CLI，核查 NIC MTU、组播路由、RTPS 域端口、时钟漂移与 XML 网卡绑定（`MIT`, `12/12` 单元测试）。
+14. [guma-robots/unitree-un383-airfreight-pack-calc](https://github.com/guma-robots/unitree-un383-airfreight-pack-calc) — 零依赖宇树 `Go2 / R1 / G1 / B2 / H2` UN38.3 `<=30% SOC` 锂电空运门限、IATA `PI965/PI966/PI967` 与木箱体积重装箱单 CLI（`MIT`, `12/12` 单元测试）。
 
 ---
 
