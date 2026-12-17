@@ -116,6 +116,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 13. [guma-robots/unitree-ros2-dds-network-preflight](https://github.com/guma-robots/unitree-ros2-dds-network-preflight) — 零依赖宇树 `Go2 EDU / G1 / R1 / B2` ROS 2 CycloneDDS / FastDDS 实机网络预检 CLI，核查 NIC MTU、组播路由、RTPS 域端口、时钟漂移与 XML 网卡绑定（`MIT`, `12/12` 单元测试）。
 14. [guma-robots/unitree-un383-airfreight-pack-calc](https://github.com/guma-robots/unitree-un383-airfreight-pack-calc) — 零依赖宇树 `Go2 / R1 / G1 / B2 / H2` UN38.3 `<=30% SOC` 锂电空运门限、IATA `PI965/PI966/PI967` 与木箱体积重装箱单 CLI（`MIT`, `12/12` 单元测试）。
 15. [guma-robots/unitree-joint-torque-thermal-budget-sim](https://github.com/guma-robots/unitree-joint-torque-thermal-budget-sim) — 零依赖宇树 `G1 / Go2 / B2 / R1` 关节扭矩余量、电机温升、热降额窗口与 `-10C..45C` 续航估算 CLI（`MIT`, `12/12` 单元测试）。
+16. [guma-robots/unitree-lidar-odometry-drift-checker](https://github.com/guma-robots/unitree-lidar-odometry-drift-checker) — 零依赖宇树 `Go2 / B2 / G1` LiDAR 里程计漂移评估 CLI，支持 `TUM / KITTI / CSV` 测算 `ATE`、`RPE`、掉帧与回环重合误差（`MIT`, `12/12` 单元测试）。
 
 ---
 
