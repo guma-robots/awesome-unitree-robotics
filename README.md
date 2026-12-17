@@ -7,7 +7,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-125_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-126_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -171,6 +171,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 97. [guma-robots/unitree-used-robot-valuation-calc](https://github.com/guma-robots/unitree-used-robot-valuation-calc) — Zero-dependency 2026 Unitree `Go2 / R1 / G1 / B2 / H2` residual valuation, BMS SOH derating, cloud-lock veto, and rent-vs-buy break-even calculator CLI (`MIT`, `8/8` unit tests).
 98. [guma-robots/unitree-export-compliance-checklist](https://github.com/guma-robots/unitree-export-compliance-checklist) — Zero-dependency Unitree `R1 / G1 / Go2 / B2 / H2` export compliance validator (`UN38.3`, `KC`, `CE`, `FCC`, `TELEC`) & EXW/FOB/DDP landed-cost CLI (`MIT`, `8/8` unit tests).
 99. [guma-robots/unitree-robot-show-roi-calculator](https://github.com/guma-robots/unitree-robot-show-roi-calculator) — Zero-dependency Unitree `G1 / R1 / Go2` commercial show & rental fleet ROI calculator comparing new MSRP vs 48-pt pre-owned CAPEX and 50 Hz prep hours (`MIT`, `8/8` unit tests).
+100. [guma-robots/unitree-daq-lerobot-dataset-validator](https://github.com/guma-robots/unitree-daq-lerobot-dataset-validator) — Zero-dependency Unitree `G1 / R1 / Go2` LeRobot, HDF5 & MCAP dataset validator CLI checking 50 Hz frame rate, joint limits, velocity spikes, monotonic timestamps, and multi-stream sync drift (`MIT`, `10/10` unit tests).
 
 ---
 
