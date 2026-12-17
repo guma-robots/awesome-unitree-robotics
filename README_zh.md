@@ -120,6 +120,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 17. [guma-robots/unitree-battery-cycle-soh-estimator](https://github.com/guma-robots/unitree-battery-cycle-soh-estimator) — 零依赖宇树 `Go2 / R1 / G1 / B2` 电池循环寿命 SOH、`mV` 压差二手评级与换电窗口测算 CLI（`MIT`, `12/12` 单元测试）。
 18. [guma-robots/unitree-choreography-bpm-timeline-linter](https://github.com/guma-robots/unitree-choreography-bpm-timeline-linter) — 零依赖宇树 `G1 / R1` 50 Hz 商演编舞 BPM 时间轴预检 CLI，校验拍点漂移、关节角速度/角加速度、多机站位间距与 H2 禁舞硬拦（`MIT`, `12/12` 单元测试）。
 19. [guma-robots/unitree-sdk2-topic-hz-watchdog](https://github.com/guma-robots/unitree-sdk2-topic-hz-watchdog) — 零依赖宇树 `Go2 / G1 / B2 / R1` SDK2 / ROS 2 话题 `JSONL/CSV` 帧率抖动、丢包突发与控制周期超时看门狗分析 CLI（`MIT`, `12/12` 单元测试）。
+20. [guma-robots/unitree-urdf-joint-limits-auditor](https://github.com/guma-robots/unitree-urdf-joint-limits-auditor) — 零依赖宇树 `Go2 / R1 / G1 / B2 / H2` 静态 URDF 质检工具，校验关节 `<limit>`、Sylvester `3x3` 惯量正定性、刚体三角不等式、碰撞尺寸与运动学树拓扑（`MIT`, `12/12` 单元测试）。
 
 ---
 
