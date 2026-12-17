@@ -129,6 +129,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 26. [guma-robots/unitree-dex3-grasp-force-envelope-calc](https://github.com/guma-robots/unitree-dex3-grasp-force-envelope-calc) — 零依赖宇树 `G1 + Dex3-1` 三指灵巧手抓取力包络、库仑摩擦锥防滑余量、指节力矩与重心偏置校核 CLI（`MIT`, `12/12` 单元测试）。
 27. [guma-robots/unitree-b2-go2w-patrol-battery-mission-planner](https://github.com/guma-robots/unitree-b2-go2w-patrol-battery-mission-planner) — 零依赖宇树 `B2 / B2-W / Go2-W` 巡检路线 `Wh/km` 能耗、低温电池折减、回充间隔与 `IP67` / `B2-Ex` 防爆边界规划 CLI（`MIT`, `12/12` 单元测试）。
 28. [guma-robots/unitree-battery-soh-un383-shipping-auditor](https://github.com/guma-robots/unitree-battery-soh-un383-shipping-auditor) — 零依赖宇树 `G1 / R1 / H1 / Go2 / B2` 电池 SOH 分级、电芯 `delta-mV` 压差与 `IATA PI965/PI967 UN38.3` 空运合规审计 CLI（`MIT`, `12/12` 单元测试）。
+29. [guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker](https://github.com/guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker) — 零依赖宇树 `Go2 EDU / G1 EDU` SDK2 版本边界、`ROS 2 CycloneDDS` 网卡/MTU、`Mid-360 / L1` 雷达子网与 48 项实验室交付前置核验 CLI（`MIT`, `12/12` 单元测试）。
 
 ---
 
