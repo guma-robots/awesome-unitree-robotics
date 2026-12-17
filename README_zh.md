@@ -111,6 +111,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 8. [guma-robots/unitree-battery-bms-health-audit](https://github.com/guma-robots/unitree-battery-bms-health-audit) — 零依赖离线宇树 BMS 电芯压差、SOH 健康度、循环次数与 UN38.3 `<=30%` SOC 空运质检 CLI（`MIT`, `10/10` 单元测试）。
 9. [guma-robots/unitree-used-robot-valuation-calc](https://github.com/guma-robots/unitree-used-robot-valuation-calc) — 零依赖 2026 宇树 `Go2 / R1 / G1 / B2 / H2` 二手残值、电池折价与租买盈亏计算器 CLI（`MIT`, `8/8` 单元测试）。
 10. [guma-robots/unitree-export-compliance-checklist](https://github.com/guma-robots/unitree-export-compliance-checklist) — 零依赖宇树 `R1 / G1 / Go2 / B2 / H2` 出口合规检查（`UN38.3` / `KC` / `CE` / `FCC` / `TELEC`）与 EXW/FOB/DDP 成本估算 CLI（`MIT`, `8/8` 单元测试）。
+11. [guma-robots/unitree-robot-show-roi-calculator](https://github.com/guma-robots/unitree-robot-show-roi-calculator) — 零依赖宇树 `G1 / R1 / Go2` 商演租赁回本与新机/48 项验机二手 TCO 测算 CLI（`MIT`, `8/8` 单元测试）。
 
 ---
 
