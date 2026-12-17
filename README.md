@@ -7,7 +7,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-141_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-142_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -187,6 +187,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 113. [guma-robots/unitree-show-venue-rf-wifi-channel-planner](https://github.com/guma-robots/unitree-show-venue-rf-wifi-channel-planner) — Zero-dependency Unitree `G1 / R1 / Go2 / B2` venue `2.4/5/6 GHz` Wi-Fi interference, `50 Hz` drop-risk & wired/offline fallback planner (`MIT`, `12/12` unit tests).
 114. [guma-robots/unitree-dex3-grasp-force-envelope-calc](https://github.com/guma-robots/unitree-dex3-grasp-force-envelope-calc) — Zero-dependency Unitree `G1 + Dex3-1` three-finger grasp force envelope, Coulomb friction-cone slip margin, phalanx torque & CoM offset calculator (`MIT`, `12/12` unit tests).
 115. [guma-robots/unitree-b2-go2w-patrol-battery-mission-planner](https://github.com/guma-robots/unitree-b2-go2w-patrol-battery-mission-planner) — Zero-dependency Unitree `B2 / B2-W / Go2-W` patrol Wh/km, cold-weather derating, recharge interval & `IP67` vs. `Ex`-zone planner (`MIT`, `12/12` unit tests).
+116. [guma-robots/unitree-battery-soh-un383-shipping-auditor](https://github.com/guma-robots/unitree-battery-soh-un383-shipping-auditor) — Zero-dependency Unitree `G1 / R1 / H1 / Go2 / B2` battery SOH grading, cell `delta-mV` imbalance & `IATA PI965/PI967 UN38.3` air-freight auditor (`MIT`, `12/12` unit tests).
 
 ---
 
