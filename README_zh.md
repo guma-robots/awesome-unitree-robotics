@@ -125,6 +125,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 22. [guma-robots/unitree-patrol-waypoint-geofence-verifier](https://github.com/guma-robots/unitree-patrol-waypoint-geofence-verifier) — 零依赖宇树 `Go2 / B2 / B2-W` 2D/3D 巡检航点、多边形电子围栏禁区交叉、坡度/台阶越障限值与返航电量冗余静态核验 CLI（`MIT`, `12/12` 单元测试）。
 23. [guma-robots/unitree-sensor-extrinsics-tf-validator](https://github.com/guma-robots/unitree-sensor-extrinsics-tf-validator) — 零依赖宇树 `Go2 / B2 / G1 / R1` 相机-LiDAR-IMU 外参 TF 树静态校验 CLI，检测四元数归一化、`SO(3)` 正交性（`det=+1`）、安装干涉与 `base_link` 可达性（`MIT`, `12/12` 单元测试）。
 24. [guma-robots/unitree-fleet-power-charging-scheduler](https://github.com/guma-robots/unitree-fleet-power-charging-scheduler) — 零依赖宇树 `Go2 / R1 / G1 / B2` 多机备电数量核算与 `16A/32A` 单回路防跳闸充电轮换排程 CLI（`MIT`, `12/12` 单元测试）。
+25. [guma-robots/unitree-show-venue-rf-wifi-channel-planner](https://github.com/guma-robots/unitree-show-venue-rf-wifi-channel-planner) — 零依赖宇树 `G1 / R1 / Go2 / B2` 商演场馆 `2.4/5/6 GHz` Wi-Fi 信道冲突、`50 Hz` 丢包风险与有线/离线兜底规划 CLI（`MIT`, `12/12` 单元测试）。
 
 ---
 
