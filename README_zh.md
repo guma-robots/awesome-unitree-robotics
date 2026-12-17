@@ -108,6 +108,8 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 5. [guma-robots/unitree-sim2real-preflight-bench](https://github.com/guma-robots/unitree-sim2real-preflight-bench) — `cyclonedds-doctor` 网卡/MTU/UDP 诊断、CycloneDDS XML 生成及 Isaac Lab / MuJoCo / SDK2 Sim2Real 预检（配套 Hugging Face 数据集 [`zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)）。
 6. [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) — 面向 `B2` / `B2-Ex` / `As2-W` 的 20 Hz 工业巡检任务仿真器（含温度/气体电子围栏、安全返航与 Nav2 模板）。
 7. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — 浏览器端 9 层语义地图编辑器、ROS 2 `.pgm/.yaml` 与 `.pcd` 导入、Nav2 `KeepoutFilter` 导出及多层 A* 校验。
+8. [guma-robots/unitree-battery-bms-health-audit](https://github.com/guma-robots/unitree-battery-bms-health-audit) — 零依赖离线宇树 BMS 电芯压差、SOH 健康度、循环次数与 UN38.3 `<=30%` SOC 空运质检 CLI（`MIT`, `10/10` 单元测试）。
+9. [guma-robots/unitree-used-robot-valuation-calc](https://github.com/guma-robots/unitree-used-robot-valuation-calc) — 零依赖 2026 宇树 `Go2 / R1 / G1 / B2 / H2` 二手残值、电池折价与租买盈亏计算器 CLI（`MIT`, `8/8` 单元测试）。
 
 ---
 
@@ -136,7 +138,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 
 ## 硬件安全与 SDK 权限边界
 
-- **先仿真后真机**：向实体电机下发 `rt/lowcmd` 前，务必先在 `unitree_mujoco` 或 `unitree_sim_isaaclab` 通过全部闭环测试。
+- **先仿真后真机**：向实体电机下发 `rt/lowcmd` 前，务必先在 `unitree_mujoco` 或 `unitree_sim_isaaclab` 通过全部全流程测试。
 - **龙门架与物理急停**：人形机器人（G1 / H1 / H2 / R1）实机测试必须配合承重龙门架保护与手边有线物理急停开关。
 - **SDK2 版本边界**：采购或二开前核对官方授权档位——消费级 `Go2 AIR/PRO` 与 `As2 AIR/PRO` 不开放完整官方底层 `unitree_sdk2` 二开接口，科研开发需选用 `EDU`/开发授权版。
 - **防爆场景边界**：油气化工区部署 `B2-Ex` 前须核验官方防爆合格证与适用防爆区域等级。
