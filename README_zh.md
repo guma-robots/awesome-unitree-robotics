@@ -132,6 +132,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 29. [guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker](https://github.com/guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker) — 零依赖宇树 `Go2 EDU / G1 EDU` SDK2 版本边界、`ROS 2 CycloneDDS` 网卡/MTU、`Mid-360 / L1` 雷达子网与 48 项实验室交付前置核验 CLI（`MIT`, `12/12` 单元测试）。
 30. [guma-robots/unitree-university-lab-grant-boq-estimator](https://github.com/guma-robots/unitree-university-lab-grant-boq-estimator) — 零依赖高校实验室宇树 `G1 EDU + Dex3-1` / `Go2 EDU` / `H1-2` / `UN38.3` 运费与 48 项二手替代基金 BOQ 预算核验 CLI（`MIT`, `12/12` 单元测试）。
 31. [guma-robots/unitree-actuator-lidar-spare-parts-lifecycle-calc](https://github.com/guma-robots/unitree-actuator-lidar-spare-parts-lifecycle-calc) — 零依赖宇树 `G1 / R1 / Go2 / B2` 关节电机、足垫、`L1 / Mid-360` 雷达与电池备件寿命及 TCO 安全库存计算 CLI（`MIT`, `12/12` 单元测试）。
+32. [guma-robots/unitree-apac-eu-import-compliance-customs-checker](https://github.com/guma-robots/unitree-apac-eu-import-compliance-customs-checker) — 零依赖宇树亚太/欧美跨境清关合规核验 CLI：`CE / UKCA / FCC / KC / PSE / TELEC / IMDA / RCM`、`UN38.3`、`IP67` vs `B2-Ex` 与 48 项发前视频验机（`MIT`, `12/12` 单元测试）。
 
 ---
 

@@ -7,7 +7,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-145_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-146_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -191,6 +191,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 117. [guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker](https://github.com/guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker) — Zero-dependency Unitree `Go2 EDU / G1 EDU` SDK2 edition boundary, `ROS 2 CycloneDDS` NIC/MTU, `Mid-360 / L1` LiDAR subnet & 48-point pre-owned lab preflight checker (`MIT`, `12/12` unit tests).
 118. [guma-robots/unitree-university-lab-grant-boq-estimator](https://github.com/guma-robots/unitree-university-lab-grant-boq-estimator) — Zero-dependency Python BOQ verifier for Unitree `G1 EDU + Dex3-1`, `Go2 EDU`, `H1-2`, `UN38.3` freight, DAQ teleop & 48-point pre-owned university grants (`MIT`, `12/12` unit tests).
 119. [guma-robots/unitree-actuator-lidar-spare-parts-lifecycle-calc](https://github.com/guma-robots/unitree-actuator-lidar-spare-parts-lifecycle-calc) — Zero-dependency Python spare-parts lifecycle, actuator, footpad, `L1 / Mid-360` LiDAR, battery fade & TCO buffer calculator for `G1 / R1 / Go2 / B2` (`MIT`, `12/12` unit tests).
+120. [guma-robots/unitree-apac-eu-import-compliance-customs-checker](https://github.com/guma-robots/unitree-apac-eu-import-compliance-customs-checker) — Zero-dependency Python APAC/EU/UK/US import compliance checker covering `CE / UKCA / FCC / KC / PSE / TELEC / IMDA / RCM`, `UN38.3`, `IP67` vs `B2-Ex` & 48-pt pre-ship video audit (`MIT`, `12/12` unit tests).
 
 ---
 
