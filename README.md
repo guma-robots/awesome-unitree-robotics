@@ -201,7 +201,7 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 - **Kin-pi: Physics-Normalized Policies for Zero-Shot Humanoid Control** (2026-12) — [arXiv:2612.18220](https://arxiv.org/abs/2612.18220)
 - **Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation** (2026-12) — [arXiv:2612.16207](https://arxiv.org/abs/2612.16207)
 - **Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search** (2026-12) — [arXiv:2612.12968](https://arxiv.org/abs/2612.12968)
-- **Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World** (2026-12) — [arXiv:2612.11498](https://arxiv.org/abs/2612.11498)
+- **Humanoid World: A Full-Spectrum Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World** (2026-12) — [arXiv:2612.11498](https://arxiv.org/abs/2612.11498)
 
 ### Core 2025–2026 Benchmarks
 
