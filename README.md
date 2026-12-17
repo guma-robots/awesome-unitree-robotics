@@ -7,7 +7,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-130_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-131_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -176,6 +176,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 102. [guma-robots/unitree-un383-airfreight-pack-calc](https://github.com/guma-robots/unitree-un383-airfreight-pack-calc) — Zero-dependency Unitree `Go2 / R1 / G1 / B2 / H2` lithium battery `Wh/kg`, UN38.3 `<=30% SOC` airfreight gate, IATA `PI965/PI966/PI967` & crate volumetric weight CLI (`MIT`, `12/12` unit tests).
 103. [guma-robots/unitree-joint-torque-thermal-budget-sim](https://github.com/guma-robots/unitree-joint-torque-thermal-budget-sim) — Zero-dependency Unitree `G1 / Go2 / B2 / R1` joint torque load, actuator winding thermal rise, derating time & `-10C..45C` battery endurance CLI (`MIT`, `12/12` unit tests).
 104. [guma-robots/unitree-lidar-odometry-drift-checker](https://github.com/guma-robots/unitree-lidar-odometry-drift-checker) — Zero-dependency Unitree `Go2 / B2 / G1` LiDAR odometry drift CLI computing `ATE`, `RPE`, frame drops, pose teleports & loop-closure error across `TUM / KITTI / CSV` (`MIT`, `12/12` unit tests).
+105. [guma-robots/unitree-battery-cycle-soh-estimator](https://github.com/guma-robots/unitree-battery-cycle-soh-estimator) — Zero-dependency Unitree `Go2 / R1 / G1 / B2` battery cycle-life SOH, `mV` cell delta grading (`Grade A / B / Replace`) & spare-pack reserve CLI (`MIT`, `12/12` unit tests).
 
 ---
 
