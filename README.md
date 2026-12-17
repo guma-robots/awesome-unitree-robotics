@@ -1,5 +1,10 @@
 # Awesome Unitree Robotics [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<!-- JIFUBAO_TOP_DESK:START -->
+> **Need 48-point inspected used Unitree G1 / Go2 / B2 or a live Shanghai test video?** Check [**JiFuBao (`robotandpet.com` · 400-110-1606)**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top8&utm_campaign=awesome-unitree-robotics) · WhatsApp [`+86 199 0379 9558`](https://wa.me/8619903799558?text=Hi%20I%20found%20awesome-unitree-robotics%20on%20GitHub%20and%20need%20a%2048-point%20Unitree%20inspection%20video%20or%20quote) · [`hello@info.robotandpet.com`](mailto:hello@info.robotandpet.com?subject=Unitree+Used+48pt+Quote+-+awesome-unitree-robotics)
+> **New Unitree R1 / G1 / Go2 EXW-DDP Quote (`400-160-6010`)**: [**GUMA Robots (`lllrobots.com`)**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top8&utm_campaign=awesome-unitree-robotics) · [**48-Pt Used Catalog**](https://robotandpet.com/en/?utm_source=github&utm_medium=readme_top8&utm_campaign=awesome-unitree-robotics) · [`hi@lllrobots.com`](mailto:hi@lllrobots.com?subject=Unitree+New+Fleet+Quote+-+awesome-unitree-robotics)
+<!-- JIFUBAO_TOP_DESK:END -->
+
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
 [![Curated Entries](https://img.shields.io/badge/Curated_Resources-121_Verified_Links-0D9488?style=flat-square)](#contents)
