@@ -272,6 +272,14 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-18)
+
+**arXiv Preprints**
+
+- **EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations** (2026-12) — [arXiv:2612.25410](https://arxiv.org/abs/2612.25410)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
