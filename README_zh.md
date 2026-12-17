@@ -123,6 +123,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 20. [guma-robots/unitree-urdf-joint-limits-auditor](https://github.com/guma-robots/unitree-urdf-joint-limits-auditor) — 零依赖宇树 `Go2 / R1 / G1 / B2 / H2` 静态 URDF 质检工具，校验关节 `<limit>`、Sylvester `3x3` 惯量正定性、刚体三角不等式、碰撞尺寸与运动学树拓扑（`MIT`, `12/12` 单元测试）。
 21. [guma-robots/unitree-im-teleop-latency-profiler](https://github.com/guma-robots/unitree-im-teleop-latency-profiler) — 零依赖宇树 `G1 / R1 / Go2` 遥操 JSONL/CSV 离线剖析 CLI，计算端到端 `p50/p95/p99` 延迟、丢帧率、视动同步偏移与 `50 Hz` 达标率（`MIT`, `12/12` 单元测试）。
 22. [guma-robots/unitree-patrol-waypoint-geofence-verifier](https://github.com/guma-robots/unitree-patrol-waypoint-geofence-verifier) — 零依赖宇树 `Go2 / B2 / B2-W` 2D/3D 巡检航点、多边形电子围栏禁区交叉、坡度/台阶越障限值与返航电量冗余静态核验 CLI（`MIT`, `12/12` 单元测试）。
+23. [guma-robots/unitree-sensor-extrinsics-tf-validator](https://github.com/guma-robots/unitree-sensor-extrinsics-tf-validator) — 零依赖宇树 `Go2 / B2 / G1 / R1` 相机-LiDAR-IMU 外参 TF 树静态校验 CLI，检测四元数归一化、`SO(3)` 正交性（`det=+1`）、安装干涉与 `base_link` 可达性（`MIT`, `12/12` 单元测试）。
 
 ---
 
