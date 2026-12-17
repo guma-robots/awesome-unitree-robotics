@@ -7,7 +7,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-123_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-124_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -169,6 +169,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 95. [guma-robots/unitree-layered-semantic-map](https://github.com/guma-robots/unitree-layered-semantic-map) — Browser-based 9-layer semantic map editor, `.pgm/.yaml` & `.pcd` importer, Nav2 `KeepoutFilter` / `FollowWaypoints` exporter, and multi-floor A* validator.
 96. [guma-robots/unitree-battery-bms-health-audit](https://github.com/guma-robots/unitree-battery-bms-health-audit) — Zero-dependency offline BMS cell-imbalance (`>30/60 mV`), cycle aging, SOH (`<85%/88%`), thermal fault, and UN38.3 `<=30%` SOC air-freight auditor CLI (`MIT`, `10/10` unit tests).
 97. [guma-robots/unitree-used-robot-valuation-calc](https://github.com/guma-robots/unitree-used-robot-valuation-calc) — Zero-dependency 2026 Unitree `Go2 / R1 / G1 / B2 / H2` residual valuation, BMS SOH derating, cloud-lock veto, and rent-vs-buy break-even calculator CLI (`MIT`, `8/8` unit tests).
+98. [guma-robots/unitree-export-compliance-checklist](https://github.com/guma-robots/unitree-export-compliance-checklist) — Zero-dependency Unitree `R1 / G1 / Go2 / B2 / H2` export compliance validator (`UN38.3`, `KC`, `CE`, `FCC`, `TELEC`) & EXW/FOB/DDP landed-cost CLI (`MIT`, `8/8` unit tests).
 
 ---
 
