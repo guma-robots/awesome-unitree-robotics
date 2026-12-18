@@ -136,6 +136,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 33. [guma-robots/unitree-flight-case-shipping-weight-battery-packer](https://github.com/guma-robots/unitree-flight-case-shipping-weight-battery-packer) — 零依赖宇树 `G1 / R1 / H1-2 / Go2 / B2` 航空箱体积重、CBM、`UN3480 / UN3481` 锂电分箱与 `<= 30% SoC` CAO 打包核验 CLI（`MIT`, `12/12` 单元测试）。
 34. [guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc](https://github.com/guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc) — 零依赖宇树 `B2 / B2-W / Go2-W` 双光热成像+Mid-360 顶载重量、CoG、`24V/48V` 辅电功耗与 `IP67` / `B2-Ex` 防爆准入核验 CLI（`MIT`, `12/12` 单元测试）。
 35. [guma-robots/unitree-rent-vs-buy-used-roi-breakeven-calc](https://github.com/guma-robots/unitree-rent-vs-buy-used-roi-breakeven-calc) — 零依赖宇树租赁 vs 买新机 vs 48 项二手盈亏平衡与利用率敏感度计算 CLI（含 `H2` 禁商演与 `IP67/Ex` 门禁，`MIT`, `12/12` 单元测试）。
+36. [guma-robots/unitree-fleet-charging-breaker-power-planner](https://github.com/guma-robots/unitree-fleet-charging-breaker-power-planner) — 零依赖宇树多机 `110V/230V 16A/32A` 断路器负载规划、错峰波次排程、`10-15 min` 散热间隔与 48 项充电器/BMS 验机 CLI（`MIT`, `12/12` 单元测试）。
 
 ---
 

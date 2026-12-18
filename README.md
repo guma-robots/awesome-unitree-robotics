@@ -7,7 +7,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
-[![Curated Entries](https://img.shields.io/badge/Curated_Resources-149_Verified_Links-0D9488?style=flat-square)](#contents)
+[![Curated Entries](https://img.shields.io/badge/Curated_Resources-150_Verified_Links-0D9488?style=flat-square)](#contents)
 [![Release](https://img.shields.io/badge/Index_Version-v1.1.0-10B981?style=flat-square)](https://github.com/guma-robots/awesome-unitree-robotics/releases)
 
 > 🌎 **English** | [🇨🇳 简体中文](README_zh.md)
@@ -195,6 +195,7 @@ Zero-dependency offline diagnostics, CycloneDDS network checks, episode DAQ qual
 121. [guma-robots/unitree-flight-case-shipping-weight-battery-packer](https://github.com/guma-robots/unitree-flight-case-shipping-weight-battery-packer) — Zero-dependency Python flight-case volumetric weight, CBM, `UN3480 / UN3481` split-box, `<= 30% SoC` CAO vs sea & 48-pt pre-pack checker (`MIT`, `12/12` unit tests).
 122. [guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc](https://github.com/guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc) — Zero-dependency Python Unitree `B2 / B2-W / Go2-W` dual EO/IR thermal + `Mid-360` payload mass, CoG shift, `24V/48V` power budget & `IP67` vs `B2-Ex` validator (`MIT`, `12/12` unit tests).
 123. [guma-robots/unitree-rent-vs-buy-used-roi-breakeven-calc](https://github.com/guma-robots/unitree-rent-vs-buy-used-roi-breakeven-calc) — Zero-dependency Python rental vs buy-new vs 48-pt pre-owned ROI breakeven & utilization sensitivity calculator with `H2` no-dance & `IP67/Ex` gates (`MIT`, `12/12` unit tests).
+124. [guma-robots/unitree-fleet-charging-breaker-power-planner](https://github.com/guma-robots/unitree-fleet-charging-breaker-power-planner) — Zero-dependency Python `110V/230V 16A/32A` breaker load planner, staggered wave scheduler, `10-15 min` cooldown & 48-pt BMS audit CLI (`MIT`, `12/12` unit tests).
 
 ---
 
