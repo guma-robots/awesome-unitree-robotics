@@ -310,6 +310,17 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-19)
+
+**arXiv Preprints**
+
+- **Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics** (2026-12) — [arXiv:2612.29337](https://arxiv.org/abs/2612.29337)
+- **MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers** (2026-12) — [arXiv:2612.28923](https://arxiv.org/abs/2612.28923)
+- **ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement** (2026-12) — [arXiv:2612.28589](https://arxiv.org/abs/2612.28589)
+- **ATHENA: A Task-agnostic Harness for Embodied Navigation Agents** (2026-12) — [arXiv:2612.27944](https://arxiv.org/abs/2612.27944)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
