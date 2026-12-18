@@ -135,6 +135,7 @@ XR 遥操作设备、多相机标定与模仿学习数据流（LeRobot / Quest 3
 32. [guma-robots/unitree-apac-eu-import-compliance-customs-checker](https://github.com/guma-robots/unitree-apac-eu-import-compliance-customs-checker) — 零依赖宇树亚太/欧美跨境清关合规核验 CLI：`CE / UKCA / FCC / KC / PSE / TELEC / IMDA / RCM`、`UN38.3`、`IP67` vs `B2-Ex` 与 48 项发前视频验机（`MIT`, `12/12` 单元测试）。
 33. [guma-robots/unitree-flight-case-shipping-weight-battery-packer](https://github.com/guma-robots/unitree-flight-case-shipping-weight-battery-packer) — 零依赖宇树 `G1 / R1 / H1-2 / Go2 / B2` 航空箱体积重、CBM、`UN3480 / UN3481` 锂电分箱与 `<= 30% SoC` CAO 打包核验 CLI（`MIT`, `12/12` 单元测试）。
 34. [guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc](https://github.com/guma-robots/unitree-b2-thermal-lidar-payload-power-budget-calc) — 零依赖宇树 `B2 / B2-W / Go2-W` 双光热成像+Mid-360 顶载重量、CoG、`24V/48V` 辅电功耗与 `IP67` / `B2-Ex` 防爆准入核验 CLI（`MIT`, `12/12` 单元测试）。
+35. [guma-robots/unitree-rent-vs-buy-used-roi-breakeven-calc](https://github.com/guma-robots/unitree-rent-vs-buy-used-roi-breakeven-calc) — 零依赖宇树租赁 vs 买新机 vs 48 项二手盈亏平衡与利用率敏感度计算 CLI（含 `H2` 禁商演与 `IP67/Ex` 门禁，`MIT`, `12/12` 单元测试）。
 
 ---
 
