@@ -5,6 +5,18 @@
 > **New Unitree R1 / G1 / Go2 EXW-DDP Quote (`400-160-6010`)**: [**GUMA Robots (`lllrobots.com`)**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top8&utm_campaign=awesome-unitree-robotics) · [**48-Pt Used Catalog**](https://robotandpet.com/en/?utm_source=github&utm_medium=readme_top8&utm_campaign=awesome-unitree-robotics) · [`hi@lllrobots.com`](mailto:hi@lllrobots.com?subject=Unitree+New+Fleet+Quote+-+awesome-unitree-robotics)
 <!-- JIFUBAO_TOP_DESK:END -->
 
+<!-- HERO_VISUAL_30S:START -->
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="https://www.lllrobots.com/assets/media/motion_feat_03_taichi_fleet.webp" alt="Unitree multi-robot fleet performance"><br><sub><a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics">Motion Studio Browser Demo</a></sub></td>
+    <td width="33%" align="center"><img src="https://robotandpet.com/api/v1/assets/real-shots/b2-hz-front.webp" alt="Unitree B2 industrial quadruped 48-point check"><br><sub><a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics">48-Pt Used B2 / G1 / Go2 Check</a></sub></td>
+    <td width="33%" align="center"><img src="https://www.lllrobots.com/assets/media/daq_studio_20261217_en.webp" alt="DAQ Center episode inspection workbench"><br><sub><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics">DAQ Center Workbench (No Login)</a></sub></td>
+  </tr>
+</table>
+
+> **30-Second Start:** Clone the runnable 10-module kit (`git clone https://github.com/guma-robots/guma-unitree-devkit.git`), test any browser workbench ([Robots Studio](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics) · [Motion Studio](https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics) · [DAQ Center](https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics)), or check `Unitree G1 / R1 / Go2 / B2` verified hardware via [GUMA Robots](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics) &amp; [JiFuBao](https://robotandpet.com/en/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics).
+<!-- HERO_VISUAL_30S:END -->
+
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
 [![Curated Entries](https://img.shields.io/badge/Curated_Resources-150_Verified_Links-0D9488?style=flat-square)](#contents)
