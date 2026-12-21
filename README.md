@@ -1,3 +1,7 @@
+<!-- LIVE_DEMO_LINE1:START -->
+> **Interactive Tools (Browser, No Login)**: [**Try Live 3D Motion Studio Sandbox (No Login) ->**](https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics) | [**2026 Unitree BOM & Lead-Time Sheet ->**](https://www.lllrobots.com/docs/unitree-2026-price-leadtime-sheet.html?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics) | [**48-Pt Used Valuation Calculator ->**](https://robotandpet.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics) | [**48-Pt Used Unitree TCO Calculator ->**](https://huggingface.co/spaces/zbr/unitree-used-tco-48pt-calculator?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics)
+<!-- LIVE_DEMO_LINE1:END -->
+
 # Awesome Unitree Robotics [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <!-- JIFUBAO_TOP_DESK:START -->
