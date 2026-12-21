@@ -1,10 +1,15 @@
 # Awesome Unitree Robotics [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=awesome-unitree-robotics) | CN `400-160-6010` / Used `400-110-1606`
-> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=awesome-unitree-robotics) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=awesome-unitree-robotics) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=awesome-unitree-robotics) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=awesome-unitree-robotics)
-> **Custom Dev & Shanghai Showroom**: [**Showroom Nav / Box Carrying / Lab DAQ / B2 Patrol Dev**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=awesome-unitree-robotics) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r61&utm_campaign=awesome-unitree-robotics)
+> **Engineer & Buyer Direct Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**3-Field Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-unitree-robotics) | CN `400-160-6010` / Pre-Owned `400-110-1606`
+> **New Unitree Export & Custom Dev**: [**goomrobot.com Wholesale Quote (EXW-DDP)**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-unitree-robotics) | [**Motion Studio & Fleet Dev**](https://goomrobot.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-unitree-robotics) | [**Shanghai Showroom**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-unitree-robotics)
+> **48-Pt Checked Pre-Owned Unitree**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-unitree-robotics) | [**Used Valuation Guide**](https://robotandpet.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_top&utm_campaign=awesome-unitree-robotics)
+> **Hardware Boundaries**: Stage choreography runs on **G1 / R1** only (`H1-2 / H2 / H2-X` are research & static display only); standard `B2 / B2-W / Go2-W` are `IP67` weatherproof only (`!= B2-Ex`, Zone 1/2 needs certified `B2-Ex`); `Go2 AIR / PRO` lack low-level `unitree_sdk2` (use `Go2 EDU`).
+
+| Quick Spec | Verified Scope |
+|---|---|
+| **Stack** | Unitree G1/R1/H1-2/H2/Go2/B2 SDK2, ROS 2, Isaac Lab, LeRobot |
+| **Local Check** | `Verified 2026 open-source index & hardware spec matrix` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 <!-- HERO_VISUAL_30S:START -->
