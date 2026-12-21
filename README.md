@@ -331,6 +331,21 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-22)
+
+**Repositories**
+
+- [AgentExams/OlympicBench](https://github.com/AgentExams/OlympicBench) — OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.
+
+**arXiv Preprints**
+
+- **Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing** (2026-12) — [arXiv:2612.30428](https://arxiv.org/abs/2612.30428)
+- **AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation** (2026-12) — [arXiv:2612.30018](https://arxiv.org/abs/2612.30018)
+- **ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation** (2026-12) — [arXiv:2612.29589](https://arxiv.org/abs/2612.29589)
+- **Targeted Reinforcement Learning via Agentic Programmatic Exploration** (2026-12) — [arXiv:2612.29497](https://arxiv.org/abs/2612.29497)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
