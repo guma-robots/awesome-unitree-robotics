@@ -346,6 +346,18 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-23)
+
+**arXiv Preprints**
+
+- **CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation** (2026-12) — [arXiv:2612.35354](https://arxiv.org/abs/2612.35354)
+- **Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See** (2026-12) — [arXiv:2612.35085](https://arxiv.org/abs/2612.35085)
+- **MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation** (2026-12) — [arXiv:2612.34555](https://arxiv.org/abs/2612.34555)
+- **GWO-SVPIO: STL-Guided Grey Wolf Noise Adaptation for Quadruped Locomotion** (2026-12) — [arXiv:2612.34551](https://arxiv.org/abs/2612.34551)
+- **RITE: Reference Interrupts for Time-Critical Evasion in Humanoids** (2026-12) — [arXiv:2612.33269](https://arxiv.org/abs/2612.33269)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
