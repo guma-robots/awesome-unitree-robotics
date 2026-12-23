@@ -358,6 +358,18 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-24)
+
+**arXiv Preprints**
+
+- **Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video** (2026-12) — [arXiv:2612.37691](https://arxiv.org/abs/2612.37691)
+- **Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning** (2026-12) — [arXiv:2612.37604](https://arxiv.org/abs/2612.37604)
+- **CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation** (2026-12) — [arXiv:2612.36576](https://arxiv.org/abs/2612.36576)
+- **Beyond Incremental Trajectory: Diffusion Policy for Visual Navigation Centered on Absolute Trajectory Representations** (2026-12) — [arXiv:2612.36216](https://arxiv.org/abs/2612.36216)
+- **MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs** (2026-12) — [arXiv:2612.36166](https://arxiv.org/abs/2612.36166)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
