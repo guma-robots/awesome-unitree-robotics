@@ -1,5 +1,6 @@
 <!-- LIVE_DEMO_LINE1:START -->
 > **1-Unit Demo to 100+ Fleet (Browser, No Login)**: [**Quote & Export Calculator (EU / UAE / SEA / AU / JP / KR) ->**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics) | [**Motion Studio 3D Sandbox ->**](https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics) | [**48-Pt Used Valuation (`robsbao.com`) ->**](https://robsbao.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics) | [**2026 Spec & Lead-Time Sheet ->**](https://www.lllrobots.com/docs/unitree-2026-price-leadtime-sheet.html?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics) | [**Used TCO Calculator ->**](https://huggingface.co/spaces/zbr/unitree-used-tco-48pt-calculator?utm_source=github&utm_medium=readme_line1_demo&utm_campaign=awesome-unitree-robotics)
+> **High-Frequency SDK2 / ROS 2 / BMS Troubleshooting**: [CycloneDDS Silent `/lowstate` & UDP Drops](https://github.com/guma-robots/guma-unitree-devkit/blob/main/docs/troubleshooting/cyclonedds-no-lowstate-and-udp-drops.md) | [Go2 AIR/PRO SDK2 Lockout & IP67 vs B2-Ex](https://github.com/guma-robots/guma-unitree-devkit/blob/main/docs/troubleshooting/go2-air-pro-vs-edu-sdk2-lowcmd-locked.md) | [G1/R1 Sim2Real Torque Fault & 35 mV BMS Check](https://github.com/guma-robots/guma-unitree-devkit/blob/main/docs/troubleshooting/g1-r1-sim2real-torque-fault-and-bms-sag.md)
 <!-- LIVE_DEMO_LINE1:END -->
 
 # Awesome Unitree Robotics [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -27,6 +28,22 @@
 
 > **30-Second Start:** Clone the runnable 10-module kit (`git clone https://github.com/guma-robots/guma-unitree-devkit.git`), test any browser workbench ([Robots Studio](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics) · [Motion Studio](https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics) · [DAQ Center](https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics)), or check `Unitree G1 / R1 / Go2 / B2` verified hardware via [GUMA Robots](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics) &amp; [JiFuBao](https://robsbao.com/en/?utm_source=github&utm_medium=awesome_hero&utm_campaign=awesome-unitree-robotics).
 <!-- HERO_VISUAL_30S:END -->
+
+<!-- R85_DECISION_AND_TROUBLESHOOTING:START -->
+## 1-Unit Demo vs. Fleet vs. 48-Pt Used (Quick Hardware Check)
+
+| Path | Best Fit | Hardware & SDK Notes | Direct Link |
+|---|---|---|---|
+| **1-Unit Lab / Demo** | Single Go2 EDU, G1 EDU, R1, R1-7a, As2, or B2 unit shipped direct from China (EXW / FOB / DDP to EU, UAE, Saudi Arabia, Singapore, Malaysia, Australia, Japan, South Korea, Latin America) | `Go2 AIR / PRO` lock out low-level `unitree_sdk2`; order `Go2 EDU / As2 / B2 / G1 EDU` for custom ROS 2 or RL policies | [Quote & Export Calculator](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_r85_matrix&utm_campaign=awesome-unitree-robotics) |
+| **Multi-Unit Fleet (3–100+)** | Commercial shows (`G1 / R1` choreography only; `H1-2 / H2 / H2-X` are research & static display only), campus labs, or industrial inspection fleets | Standard `B2 / B2-W / Go2-W` carry `IP67` weather sealing only (`!= B2-Ex`); Zone 1/2 explosive sites need certified `B2-Ex` | [Fleet Quote Desk](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_r85_matrix&utm_campaign=awesome-unitree-robotics) · [Robots Studio 3D](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r85_matrix&utm_campaign=awesome-unitree-robotics) |
+| **48-Pt Checked Used** | Lower upfront capex for university labs, SLAM tests, or backup units with serial-matched bench video before shipping | Every JiFuBao (`robsbao.com`) unit logs 3-minute load BMS cell delta (`<= 35 mV`), actuator backlash, and port tests | [48-Pt Inspection (`robsbao.com`)](https://robsbao.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_r85_matrix&utm_campaign=awesome-unitree-robotics) · [Used Valuation](https://robsbao.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_r85_matrix&utm_campaign=awesome-unitree-robotics) |
+
+### SDK2, ROS 2 & CycloneDDS Field Troubleshooting
+
+- [CycloneDDS Silent `/lowstate` & UDP Packet Drops](https://github.com/guma-robots/guma-unitree-devkit/blob/main/docs/troubleshooting/cyclonedds-no-lowstate-and-udp-drops.md) — Pin NIC interface name, stop multi-homed loopback routing, and set `rmem_max` before starting ROS 2 Humble/Jazzy nodes.
+- [Go2 AIR/PRO `LowCmd` Lockout & `IP67` vs. `B2-Ex` Boundary](https://github.com/guma-robots/guma-unitree-devkit/blob/main/docs/troubleshooting/go2-air-pro-vs-edu-sdk2-lowcmd-locked.md) — Why consumer Go2 trims reject `rt/lowcmd` and how to verify `EDU` / `B2-Ex` SKUs before paying a deposit.
+- [G1 / R1 Sim2Real Joint Torque Fault & 35 mV BMS Sag](https://github.com/guma-robots/guma-unitree-devkit/blob/main/docs/troubleshooting/g1-r1-sim2real-torque-fault-and-bms-sag.md) — Catching URDF/MJCF actuator limit mismatch and weak packs before a real robot drops on the lab floor.
+<!-- R85_DECISION_AND_TROUBLESHOOTING:END -->
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-G1_%7C_H2--X_%7C_R1_%7C_Go2_%7C_As2_%7C_B2-0F172A?style=flat-square)](#hardware-safety--sdk-access)
