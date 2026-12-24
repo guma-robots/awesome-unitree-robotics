@@ -2,7 +2,7 @@
 title: "Used Humanoid & Quadruped Robot Buying Guide 2026: 48-Point Video Verification, SDK Transfer & Resale Valuation"
 published: true
 tags: robotics, embodiedai, unitree, ros2
-canonical_url: https://robotandpet.com/en/guides/48-point-video-inspection.html
+canonical_url: https://robsbao.com/en/guides/48-point-video-inspection.html
 ---
 
 Buying or reselling a second-hand humanoid or quadruped robot in 2026—whether a **Unitree G1**, **G1 EDU**, **Go2 Pro/EDU**, **B2/B2-W**, **AgiBot Lingxi X2**, **DEEP Robotics Jueying X30 / Lynx M20**, **Booster K1**, or **AgileX Cobot Magic (Mobile ALOHA)**—carries three expensive hidden risks that standard consumer electronics marketplaces never catch:
@@ -11,12 +11,12 @@ Buying or reselling a second-hand humanoid or quadruped robot in 2026—whether 
 2. **Locked SDK & cloud binding**: Buying a consumer trim (`Go2 Air`, `G1 Standard`, `As2 Air/Pro`) or a unit still bound to the seller's factory cloud account leaves research labs unable to run `rt/lowcmd`, `unitree_sdk2`, or ROS 2 Humble policies.
 3. **Opaque secondary pricing**: Without live resale benchmarks, buyers overpay for worn hardware or skip critical battery State-of-Health (SOH) deductions.
 
-To solve this, **JiFuBao (`https://robotandpet.com/`)**—an independent embodied AI robot resale and valuation platform in ecosystem synergy with **GUMA Robots (`https://www.lllrobots.com/`)**—standardized a two-stage verification protocol and live valuation API (`/api/v1/robot-models`) covering **212 robot models across 111+ brands**.
+To solve this, **JiFuBao (`https://robsbao.com/`)**—an independent embodied AI robot resale and valuation platform in ecosystem synergy with **GUMA Robots (`https://www.lllrobots.com/`)**—standardized a two-stage verification protocol and live valuation API (`/api/v1/robot-models`) covering **212 robot models across 111+ brands**.
 
 Full bilingual guides and benchmark data:
-- **JiFuBao Unified Platform (EN/ZH)**: [https://robotandpet.com/](https://robotandpet.com/)
-- **English Buyer & Valuation Guides**: [https://robotandpet.com/en/guides/](https://robotandpet.com/en/guides/)
-- **48-Point Inspection Standard**: [https://robotandpet.com/en/guides/48-point-video-inspection.html](https://robotandpet.com/en/guides/48-point-video-inspection.html)
+- **JiFuBao Unified Platform (EN/ZH)**: [https://robsbao.com/](https://robsbao.com/)
+- **English Buyer & Valuation Guides**: [https://robsbao.com/en/guides/](https://robsbao.com/en/guides/)
+- **48-Point Inspection Standard**: [https://robsbao.com/en/guides/48-point-video-inspection.html](https://robsbao.com/en/guides/48-point-video-inspection.html)
 - **Open Hugging Face Dataset (212 Models + 48 Checkpoints)**: [https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)
 
 ---
@@ -42,7 +42,7 @@ Values below come directly from JiFuBao's live `/api/v1/robot-models` catalog (C
 | **AgileX Cobot Magic (ALOHA)** | Wheeled Dual-Arm | ¥128,000 (~$19,800) | ¥78,336 / ¥92,160 / ¥105,984 | 16 / 4 kg | `full_transfer` |
 | **Booster K1** | Compact Humanoid | ¥49,900 (~$7,900) | ¥30,539 / ¥35,928 / ¥41,317 | 22 / 1.5 kg | `full_transfer` |
 
-> **Note on Overseas Export Pricing**: International buyers sourcing inspected used or refurbished robots out of China should budget **`+18%`** for export re-inspection, shock-proof crating, UN38.3 lithium battery compliance preparation, and export clearance ([Export Guide](https://robotandpet.com/en/guides/global-export-and-ddp-trade.html)).
+> **Note on Overseas Export Pricing**: International buyers sourcing inspected used or refurbished robots out of China should budget **`+18%`** for export re-inspection, shock-proof crating, UN38.3 lithium battery compliance preparation, and export clearance ([Export Guide](https://robsbao.com/en/guides/global-export-and-ddp-trade.html)).
 
 ---
 
@@ -74,13 +74,13 @@ For higher-value humanoid and industrial quadruped transactions, JiFuBao's Stage
 
 - **Always run Sim2Real preflight first**: Validate custom `rt/lowcmd` controllers in `unitree_mujoco` or Isaac Lab before deploying on second-hand hardware.
 - **Overhead gantry + wired E-stop**: Always test used bipedal humanoids under a load-rated overhead gantry with a wired emergency stop within reach.
-- **Consumer vs. EDU trims**: Do not purchase `Go2 Air/Pro` or `Unitree G1 Basic` expecting full low-level `unitree_sdk2` motor control—verify `edu_open` or `full_transfer` EDU hardware in writing via [`sdk-transfer-and-unbinding-guide.html`](https://robotandpet.com/en/guides/sdk-transfer-and-unbinding-guide.html).
+- **Consumer vs. EDU trims**: Do not purchase `Go2 Air/Pro` or `Unitree G1 Basic` expecting full low-level `unitree_sdk2` motor control—verify `edu_open` or `full_transfer` EDU hardware in writing via [`sdk-transfer-and-unbinding-guide.html`](https://robsbao.com/en/guides/sdk-transfer-and-unbinding-guide.html).
 
 ---
 
 ## Ecosystem Resources
 
-- **JiFuBao Bilingual Guides Hub**: [https://robotandpet.com/en/guides/](https://robotandpet.com/en/guides/) · [https://robotandpet.com/guides/](https://robotandpet.com/guides/)
+- **JiFuBao Bilingual Guides Hub**: [https://robsbao.com/en/guides/](https://robsbao.com/en/guides/) · [https://robsbao.com/guides/](https://robsbao.com/guides/)
 - **Hugging Face Benchmark Dataset**: [https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench](https://huggingface.co/datasets/zbr/used-embodied-robot-valuation-48pt-bench)
 - **GUMA Robots New Systems, Motion Studio & DAQ Center**: [https://www.lllrobots.com/](https://www.lllrobots.com/) · [https://www.lllrobots.com/en/guides/used-48pt-inspection.html](https://www.lllrobots.com/en/guides/used-48pt-inspection.html)
 - **2026 Unitree TCO & Rental Calculator**: [https://goomrobot.com/](https://goomrobot.com/)
