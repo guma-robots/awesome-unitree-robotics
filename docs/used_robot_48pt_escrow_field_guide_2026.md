@@ -8,17 +8,17 @@ Before releasing escrow or wiring cross-border funds, verify all specs in the **
 
 ## 1. Live Secondary Market Anchor Prices (211 Verified Models)
 
-Source: [JiFuBao `/api/v1/robot-models`](https://robotandpet.com/api/v1/robot-models) · [English Guides](https://robotandpet.com/en/guides/) · [中文指南](https://robotandpet.com/guides/).
+Source: [JiFuBao `/api/v1/robot-models`](https://robsbao.com/api/v1/robot-models) · [English Guides](https://robsbao.com/en/guides/) · [中文指南](https://robsbao.com/guides/).
 
 | Model | New MSRP (CNY) | Used Low / Median / High (CNY) | SDK Access Tier | Official SKU Guide |
 |---|---:|---|---|---|
-| **Unitree Go2** | `¥9,997` | `¥6,118 / ¥7,198 / ¥8,278` | `full_transfer` | [Go2 Guide](https://robotandpet.com/en/guides/model-unitree-go2.html) |
-| **Unitree Go2 EDU** | `¥78,000` | `¥46,000 / ¥54,000 / ¥62,000` | `edu_open` | [Go2 Guide](https://robotandpet.com/en/guides/model-unitree-go2.html) |
-| **Unitree R1** | `¥29,900` | `¥18,299 / ¥21,528 / ¥24,757` | `full_transfer` | [R1 Guide](https://robotandpet.com/en/guides/model-unitree-r1.html) |
-| **Unitree G1** | `¥85,000` | `¥52,020 / ¥61,200 / ¥70,380` | `full_transfer` | [G1 Guide](https://robotandpet.com/en/guides/model-unitree-g1.html) |
-| **Unitree G1 EDU** | `¥249,000` | `¥148,000 / ¥172,000 / ¥215,000` | `edu_open` | [G1 Guide](https://robotandpet.com/en/guides/model-unitree-g1.html) |
-| **Unitree B2** | `¥299,000` | `¥208,250 / ¥245,000 / ¥281,750` | `full_transfer` | [B2 Guide](https://robotandpet.com/en/guides/model-unitree-b2.html) |
-| **AgileX Cobot Magic (ALOHA)** | `¥128,000` | `¥78,336 / ¥92,160 / ¥105,984` | `full_transfer` | [Multi-Brand](https://robotandpet.com/en/guides/multi-brand-embodied-robot-valuation.html) |
+| **Unitree Go2** | `¥9,997` | `¥6,118 / ¥7,198 / ¥8,278` | `full_transfer` | [Go2 Guide](https://robsbao.com/en/guides/model-unitree-go2.html) |
+| **Unitree Go2 EDU** | `¥78,000` | `¥46,000 / ¥54,000 / ¥62,000` | `edu_open` | [Go2 Guide](https://robsbao.com/en/guides/model-unitree-go2.html) |
+| **Unitree R1** | `¥29,900` | `¥18,299 / ¥21,528 / ¥24,757` | `full_transfer` | [R1 Guide](https://robsbao.com/en/guides/model-unitree-r1.html) |
+| **Unitree G1** | `¥85,000` | `¥52,020 / ¥61,200 / ¥70,380` | `full_transfer` | [G1 Guide](https://robsbao.com/en/guides/model-unitree-g1.html) |
+| **Unitree G1 EDU** | `¥249,000` | `¥148,000 / ¥172,000 / ¥215,000` | `edu_open` | [G1 Guide](https://robsbao.com/en/guides/model-unitree-g1.html) |
+| **Unitree B2** | `¥299,000` | `¥208,250 / ¥245,000 / ¥281,750` | `full_transfer` | [B2 Guide](https://robsbao.com/en/guides/model-unitree-b2.html) |
+| **AgileX Cobot Magic (ALOHA)** | `¥128,000` | `¥78,336 / ¥92,160 / ¥105,984` | `full_transfer` | [Multi-Brand](https://robsbao.com/en/guides/multi-brand-embodied-robot-valuation.html) |
 
 > **Export Budget Rule**: Buyers importing from China to the US, EU, UK, Korea, or Japan should add **`+18%`** on top of domestic verified used pricing to cover export re-inspection, shock-proof crating, and **UN38.3** lithium battery documentation. For new units or 10+ bulk orders under EXW/FOB/DDP terms, request a formal quote at [GUMA Robots Wholesale](https://www.lllrobots.com/en/wholesale-quote.html).
 
@@ -32,7 +32,7 @@ Source: [JiFuBao `/api/v1/robot-models`](https://robotandpet.com/api/v1/robot-mo
 3. Power on in the same continuous take and run a 10-second stand-up / walk-in-place test. Reject studio photos or spliced clips.
 
 ### Stage 2: 5 Veto Gates from the 48-Point Standard (`NJ-01 ~ NJ-48`)
-Full protocol: [robotandpet.com/en/guides/48-point-video-inspection.html](https://robotandpet.com/en/guides/48-point-video-inspection.html) · Local audit CLI: [`unitree-used-inspection-cli`](https://github.com/guma-robots/unitree-used-inspection-cli).
+Full protocol: [robsbao.com/en/guides/48-point-video-inspection.html](https://robsbao.com/en/guides/48-point-video-inspection.html) · Local audit CLI: [`unitree-used-inspection-cli`](https://github.com/guma-robots/unitree-used-inspection-cli).
 
 1. **Frame Symmetry (`<= 2 mm`)**: Check foot/hip laser alignment on a flat reference plane. Any bend > 2 mm is a hard veto.
 2. **100% Actuator Node Online**: Confirm every CAN / EtherCAT joint motor reports cleanly with zero encoder jumps.
