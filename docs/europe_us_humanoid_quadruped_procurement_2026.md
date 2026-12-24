@@ -2,7 +2,7 @@
 
 **Executive Summary for EU & North American Engineering Leads:** Sourcing humanoid and quadruped robots from China in 2026—whether brand-new wholesale fleets (**Unitree R1 / G1 / Go2 / B2**) or 48-point warehouse-inspected pre-owned multi-brand units (**Unitree, AgiBot, DEEP Robotics, EngineAI, AgileX, Booster**)—requires aligning **Incoterms (EXW / FOB / DDP)**, **UN38.3 lithium battery air/sea compliance**, **CE / FCC hardware documentation boundaries**, and **SDK2 access verification (`edu_open` vs `basic_only`)** before any purchase order is issued.
 
-- **Pre-Owned Valuation, 48-Point Inspection & Global Export Re-Inspection**: [https://robotandpet.com/en/guides/](https://robotandpet.com/en/guides/) (`https://robotandpet.com/`)
+- **Pre-Owned Valuation, 48-Point Inspection & Global Export Re-Inspection**: [https://robsbao.com/en/guides/](https://robsbao.com/en/guides/) (`https://robsbao.com/`)
 - **New Unitree Wholesale, EXW/FOB/DDP Export & Fleet Engineering Delivery**: [https://www.lllrobots.com/en/wholesale-quote.html](https://www.lllrobots.com/en/wholesale-quote.html)
 - **Interactive 2026 Buy-vs-Rent TCO Calculator**: [https://goomrobot.com/](https://goomrobot.com/)
 - **Open 220-Row Multilingual Benchmark Dataset (EN / ZH / KO / JA / DE / ES)**: [https://huggingface.co/datasets/zbr/used-vs-new-embodied-robot-tco-2026](https://huggingface.co/datasets/zbr/used-vs-new-embodied-robot-tco-2026)
@@ -22,7 +22,7 @@
 | **AgiBot Lingxi X2 / Expedition A2** | Compact / Full Humanoid | ¥98,000 / ¥168,000 | ¥70,560 / ¥120,960 | `full_transfer` | Embodied HRI, bilingual showroom & multi-modal research |
 | **AgileX Cobot Magic (ALOHA)** | Wheeled Dual-Arm | ¥128,000 (~$19,800) | ¥92,160 | `full_transfer` | High-throughput bimanual VLA data collection (`LeRobot`, `openpi`) |
 
-> **Export Compliance & +18% Re-Inspection Buffer:** International buyers importing used units from China via JiFuBao (`robotandpet.com`) should budget **`+18%`** over domestic CNY used prices for Stage 2 export re-inspection, shock-proof flight-case crating, UN38.3 lithium battery transport documentation, and commercial export clearance ([Global Export Guide](https://robotandpet.com/en/guides/global-export-and-ddp-trade.html)).
+> **Export Compliance & +18% Re-Inspection Buffer:** International buyers importing used units from China via JiFuBao (`robsbao.com`) should budget **`+18%`** over domestic CNY used prices for Stage 2 export re-inspection, shock-proof flight-case crating, UN38.3 lithium battery transport documentation, and commercial export clearance ([Global Export Guide](https://robsbao.com/en/guides/global-export-and-ddp-trade.html)).
 
 ---
 
@@ -38,7 +38,7 @@
 
 ## 3. Mandatory 48-Point Pre-Shipment Verification (Used Units)
 
-Before escrow release on any pre-owned shipment bound for Europe or North America, verify all 7 engineering dimensions ([48-Point Inspection Standard](https://robotandpet.com/en/guides/48-point-video-inspection.html)):
+Before escrow release on any pre-owned shipment bound for Europe or North America, verify all 7 engineering dimensions ([48-Point Inspection Standard](https://robsbao.com/en/guides/48-point-video-inspection.html)):
 
 1. **Mechanical Symmetry (`NJ-01 ~ NJ-07`)**: Laser-level frame symmetry `<= 2 mm` (`veto`), intact factory tamper-evident seals (`veto`), footpad/tire remaining life `>= 50%`.
 2. **Actuators & CAN/EtherCAT (`NJ-08 ~ NJ-15`)**: 100% online joint driver verification (`veto`), zero-point calibration, harmonic reducer backlash audit.
