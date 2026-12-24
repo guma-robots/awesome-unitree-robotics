@@ -387,6 +387,18 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-25)
+
+**arXiv Preprints**
+
+- **MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula** (2026-12) — [arXiv:2612.39768](https://arxiv.org/abs/2612.39768)
+- **LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control** (2026-12) — [arXiv:2612.39159](https://arxiv.org/abs/2612.39159)
+- **Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives** (2026-12) — [arXiv:2612.39146](https://arxiv.org/abs/2612.39146)
+- **Fine-Tuning World Models Without Losing Their Sense of External Forces** (2026-12) — [arXiv:2612.38820](https://arxiv.org/abs/2612.38820)
+- **ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers** (2026-12) — [arXiv:2612.38709](https://arxiv.org/abs/2612.38709)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
