@@ -401,6 +401,18 @@ Verified arXiv preprints validating Unitree G1, Go2, H1, and B2 hardware or simu
 
 ---
 
+### Automated Verified Additions (2026-12-26)
+
+**arXiv Preprints**
+
+- **YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations** (2026-12) — [arXiv:2612.41243](https://arxiv.org/abs/2612.41243)
+- **SteerWBC: Precise and Steerable Whole-Body Control for Humanoids** (2026-12) — [arXiv:2612.40660](https://arxiv.org/abs/2612.40660)
+- **What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing** (2026-12) — [arXiv:2612.39999](https://arxiv.org/abs/2612.39999)
+- **SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller** (2026-12) — [arXiv:2612.39819](https://arxiv.org/abs/2612.39819)
+- **Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion** (2026-12) — [arXiv:2612.38079](https://arxiv.org/abs/2612.38079)
+
+---
+
 ## Hardware Safety & SDK Access
 
 - **Sim-First Validation**: Always validate new policies in `unitree_mujoco` or `unitree_sim_isaaclab` before flashing or streaming `rt/lowcmd` commands to physical actuators.
